@@ -8,5 +8,5 @@ Used in:
 Methods:
 
 * getContact: returns various contact information for a Associate.
-> * No Input Param
+> * No input parameters
 > * Returns Contact.
