@@ -23,4 +23,6 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
 
+[MockInterviewFlowLaunchHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewFlowLaunchHost)
+
 Soon to be filled out with further Documentation of the project.
