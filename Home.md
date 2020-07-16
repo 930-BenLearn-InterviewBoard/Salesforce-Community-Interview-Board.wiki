@@ -10,6 +10,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [AssociateMeetingController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingController)
 
+[MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
+
 
 ### TEST CLASSES
 
