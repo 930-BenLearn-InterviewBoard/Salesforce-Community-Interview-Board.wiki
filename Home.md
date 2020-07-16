@@ -39,6 +39,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
 
+[MockInterviewsListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListControllerTest)
+
 ### HELPER CLASSES
 
 [Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
