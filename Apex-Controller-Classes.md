@@ -26,6 +26,7 @@ Methods:
 **AssociateMeetingsControllerTest.**
 
 Test class for AssociateMeetingController. 
+
 Methods:
 * testAsCommunityUser. Void, no param. 
 > * Creates a community user and then use System.runAs() to run the test as that user. 
