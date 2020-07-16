@@ -23,12 +23,17 @@ Methods:
 > * Creates a Test Meeting (Meeting__c Object) 
 > * Calls the createMeeting() method and assert results.
 
-* createMeetingTest. Void, no param.
+* createMeetingAllBatchTest. Void, no param.
 > * Calls the makeClients and makeAssociates methods.
 > * Creates a Test Meeting (Meeting__c Object) 
-> * Calls the createMeeting() method and assert results.
+> * Calls the createMeetingAllBatch() method three times with varying inputs and assert results.
 
-* createMeetingTest. Void, no param.
+* createMeetingNullTest. Void, no param.
+> * Null Test
 > * Calls the makeClients and makeAssociates methods.
-> * Creates a Test Meeting (Meeting__c Object) 
-> * Calls the createMeeting() method and assert results.
+> * Calls the createMeeting() method three times with varying inputs and assert results.
+
+* createMeetingAllBatchNullTest. Void, no param.
+> * Null Test
+> * Calls the makeClients and makeAssociates methods.
+> * Calls the createMeetingAllBatch() method three times with varying inputs and assert results.
