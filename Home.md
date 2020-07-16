@@ -29,4 +29,6 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
 
+[FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
+
 Soon to be filled out with further Documentation of the project.
