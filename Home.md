@@ -13,7 +13,7 @@ Welcome to the Interview-Board-Frontend wiki!
 [MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
 
 
-### TEST CLASSES
+### TEST CLASSES.
 
 [AssociateMeetingsControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingsControllerTest)
 
