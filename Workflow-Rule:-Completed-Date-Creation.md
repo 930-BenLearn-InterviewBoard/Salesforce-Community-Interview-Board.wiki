@@ -2,15 +2,15 @@
 
 **Object**
 
-Meeting__c
+Meeting (Meeting__c)
 
 **Evaluation Criteria**
 
-When a Meeting__c is created and everytime it's edited.
+When a Meeting is created and everytime it's edited.
 
 **Rule Criteria**
 
-Meeting_Status__c is changed from 'On Schedule' to 'Completed'
+Meeting Status is changed from 'On Schedule' to 'Completed'
 
 **Action**
 
