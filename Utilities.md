@@ -1,6 +1,3 @@
-**Utilities**
-
-
 Used in:
 * Classes:
 * > CreateMockInterviewController.
