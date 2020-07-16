@@ -25,4 +25,6 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewFlowLaunchHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewFlowLaunchHost)
 
+[MockInterviewPrepareWithFlowLaunch](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewPrepareWithFlowLaunch)
+
 Soon to be filled out with further Documentation of the project.
