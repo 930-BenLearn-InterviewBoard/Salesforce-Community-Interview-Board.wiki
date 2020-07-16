@@ -37,6 +37,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMeetingApexContTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexContTest)
 
+[CreateMockInterviewControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewControllerTest)
+
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
 
 [MockInterviewsListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListControllerTest)
