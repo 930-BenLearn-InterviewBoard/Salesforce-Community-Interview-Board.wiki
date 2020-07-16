@@ -6,6 +6,9 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [ERD](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ERD)
 
+### APEX CONTROLLERS.
+
+[AssociateMeetingController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingController)
 
 
 ### TEST CLASSES
