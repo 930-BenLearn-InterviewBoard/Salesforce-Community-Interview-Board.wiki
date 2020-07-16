@@ -8,5 +8,5 @@ Methods:
 > * Returns a List of Question__c
 
 * deleteQuestions:Provides the ability to deleted selected questions from the question pool.
-* > Input a List of Id's
-* > Void Return
+> * Input a List of Id's
+> * Void Return
