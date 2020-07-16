@@ -3,7 +3,7 @@ Test class for MockInterviewListController.
 Methods:
 
 * MakeUser: No Parameters, Void return
-* Instantiates a user with the Associate Profile
+> * Instantiates a user with the Associate Profile
 > * creates test Contact and Account
 
 * MockInterviewsListControllerTest:No Parameters, Void Return
