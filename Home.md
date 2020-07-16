@@ -19,6 +19,10 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
 
+### HELPER CLASSES
+
+[Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
+
 ### AURA COMPONENTS.
 
 [UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
