@@ -3,7 +3,8 @@ CreateMeetingApexCont.
 Used in:
 
 * Aura Components:
-* > CreateMeeting
+> *  CreateMeeting
+
 Methods:
 
 * getAll: Returns a list of lists of Clients, Associates and Batch Objects to the JavaScript Controller.
