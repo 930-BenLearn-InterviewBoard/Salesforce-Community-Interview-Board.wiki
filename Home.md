@@ -8,11 +8,21 @@ Welcome to the Interview-Board-Frontend wiki!
 
 ### APEX CONTROLLERS.
 
+[AssociateController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateController)
+
+[AssociateInfoController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfoController)
+
 [AssociateMeetingController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingController)
 
-[MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
+[BatchClientCreationController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreationController)
+
+[BatchClientlistContoller](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientlistContoller)
+
+[CreateMeetingApexCont](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexCont)
 
 [CreateMockInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewController)
+
+[MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
 
 [QuestionPoolApexController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionPoolApexController)
 
@@ -20,6 +30,12 @@ Welcome to the Interview-Board-Frontend wiki!
 ### TEST CLASSES.
 
 [AssociateMeetingsControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingsControllerTest)
+
+[BatchClientCreationTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreationTest)
+
+[BatchListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchListControllerTest)
+
+[CreateMeetingApexContTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexContTest)
 
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
 
