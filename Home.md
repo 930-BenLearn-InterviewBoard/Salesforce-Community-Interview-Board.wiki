@@ -24,6 +24,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MeetingAssignmentController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignmentController)
 
+[MeetingListController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingListController)
+
 [MockInterviewListController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListController)
 
 [MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
