@@ -1,15 +1,15 @@
-**AssociateInfo**
+## **AssociateInfo**
 
-* Controller: AssociateInfoController
+### Controller: AssociateInfoController
 
-* View: 
+### View: 
 > * RecordForm For Contact Object
 
-* Attributes:
+### Attributes:
 > * name="recordId" type="String" : Record ID of selected contact
 > * name="fields" type="String[]" default="['Name','AccountId','Title','MobilePhone','Email','MailingAddres
 
-* Events
+### Events
 > * Init : Call getContact Method of controller
 > * AssociateName: action="{!c.handleEvent} : Set record Id
 
