@@ -68,3 +68,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
 
 [AssociateMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetings)
+
+[AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
