@@ -59,6 +59,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
 
+[EmptyComponentEvent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/EmptyComponentEvent-(COMPONENT-Event))
+
 [FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
 
 [FlowClose ( Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
