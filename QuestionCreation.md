@@ -8,7 +8,7 @@
 > * Picklist to select stack
 > * Picklist to select meetings (if the user is an admin)
 > * Button to submit question
-> * * Fires the EmptyComponentEvent
+> > * Fires the EmptyComponentEvent
 
 ### Attributes:
 > * name="subject" type="String"
@@ -20,3 +20,6 @@
 > * init: Calls helper.loadMeetings, which calls loadAllMeetings method of controller
 > * inputQuestion: Validates input and calls helper.saveQuestionHelper, which calls saveQuestion method of controller.
 > * meetingChange: Gets the id of the picklist selected meeting
+
+### References
+> * InterviewReview Component
