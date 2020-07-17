@@ -8,7 +8,7 @@
 > * Picklist to select stack
 > * Picklist to select meetings (if the user is an admin)
 > * Button to submit question
-> > * Fires the EmptyComponentEvent
+>   * Fires the EmptyComponentEvent
 
 ### Attributes:
 > * name="subject" type="String"
