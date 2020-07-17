@@ -34,6 +34,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
 
+[associateInterviews](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/associateInterviews)
+
 [AssociateMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetings)
 
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
