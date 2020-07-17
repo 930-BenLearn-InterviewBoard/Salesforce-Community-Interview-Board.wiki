@@ -1,6 +1,10 @@
-**AssociateName**
+## **AssociateName**
 
-* Application Event.
+### Application Event.
 
-* Attributes:
+### Attributes:
 > * attribute name="AId" type="String"
+
+### References:
+> * Handled in:
+>   * AssociateName Component
