@@ -90,6 +90,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
 
+[SyncUtility](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncUtility)
+
 ### TEST CLASSES.
 
 [AssociateMeetingsControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingsControllerTest)
