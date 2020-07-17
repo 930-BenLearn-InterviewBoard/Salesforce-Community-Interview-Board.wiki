@@ -28,6 +28,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewListController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListController)
 
+[SyncController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncController)
 
 ### TEST CLASSES.
 
