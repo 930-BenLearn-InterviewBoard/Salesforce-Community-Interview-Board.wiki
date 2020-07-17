@@ -90,6 +90,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MeetingAssignment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignment)
 
+[MeetingTiles](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingTiles)
+
 ### Events
 
 [AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
@@ -100,4 +102,4 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
 
-[MeetingTiles](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingTiles)
+
