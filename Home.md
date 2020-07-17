@@ -114,6 +114,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [InterviewQuestionsTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/InterviewQuestionsTest)
 
+[MeetingAssignmentControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignmentControllerTest)
+
 [MockInterviewsListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListControllerTest)
 
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
