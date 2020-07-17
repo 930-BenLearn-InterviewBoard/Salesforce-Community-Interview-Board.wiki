@@ -74,6 +74,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuestionCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreation)
 
+[QuestionCreationHarness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationHarness)
+
 ### Events
 
 [AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
