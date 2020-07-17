@@ -20,9 +20,9 @@ Attributes:
 
 Controller:
 
-* updateSchedule - schedule new sync job at the selected time and display on page
-* getSchedule - calls helper method to fetch current job schedule time
+* updateSchedule - Schedule new sync job at the selected time and display on page. Called on init.
+* getSchedule - Calls helper method to fetch current job schedule time
 
 Helper:
 
-* fetchSchedule - fetches current scheduled sync job time from server
+* fetchSchedule - Fetches current scheduled sync job time from server
