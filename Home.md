@@ -50,13 +50,17 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMeeting](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeeting)
 
+[FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
+
 [Harness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Harness)
 
 [InterviewForceComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/InterviewForceComponent)
 
 [ManualSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ManualSync)
 
-[UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
+[MeetingAssignment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignment)
+
+[MeetingTiles](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingTiles)
 
 [MockInterviewFlowLaunchHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewFlowLaunchHost)
 
@@ -64,17 +68,13 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
 
-[FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
-
-[ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
-
-[MeetingAssignment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignment)
-
-[MeetingTiles](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingTiles)
-
 [QuestionCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreation)
 
 [QuestionCreationHarness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationHarness)
+
+[ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
+
+[UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
 
 ### Events
 
