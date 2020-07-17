@@ -72,3 +72,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
 
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
+
+[BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
