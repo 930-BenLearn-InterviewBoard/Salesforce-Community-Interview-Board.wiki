@@ -66,3 +66,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
+
+[AssociateMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetings)
