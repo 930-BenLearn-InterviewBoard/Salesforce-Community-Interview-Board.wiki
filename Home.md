@@ -56,6 +56,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [Harness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Harness)
 
+[header](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/header)
+
 [InterviewForceComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/InterviewForceComponent)
 
 [ManualSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ManualSync)
