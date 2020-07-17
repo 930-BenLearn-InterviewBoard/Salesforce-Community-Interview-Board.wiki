@@ -82,3 +82,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [BatchClientlist](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientlist)
 
 [CompletedInterviews](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CompletedInterviews)
+
+[CreateMeeting](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeeting)
