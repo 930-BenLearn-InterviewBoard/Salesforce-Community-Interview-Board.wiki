@@ -80,3 +80,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [BatchClientWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientWrapper)
 
 [BatchClientlist](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientlist)
+
+[CompletedInterviews](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CompletedInterviews)
