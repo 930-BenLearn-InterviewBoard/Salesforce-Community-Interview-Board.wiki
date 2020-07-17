@@ -30,6 +30,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
 
+[QuestionCreationController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationController)
+
 [QuestionPoolApexController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionPoolApexController)
 
 [SyncController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncController)
