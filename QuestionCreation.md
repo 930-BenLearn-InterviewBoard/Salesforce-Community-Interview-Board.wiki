@@ -11,10 +11,17 @@
 >   * Fires the EmptyComponentEvent
 
 ### Attributes:
-> * name="subject" type="String"
-> * name="question" type="String"
+> * name="DisplayList" type="Boolean"
+> * name="isAssociate" type="Boolean" default="true"
 > * name="meetings" type="Meeting__c[]"
+> * name="question" type="String"
+> * name="questionStack" type="String"
+> * name="questionType" type="String"
 > * name="selectedMeetingId" type="String"
+> * name="typeMap" type="Map" - Map for type <-> stack
+> * name="meetings" type="Meeting__c[]" -  picklist value for all the meetings
+> * name="allStacks" type="String[]"/> - picklist value for stack
+> * name="availableTypes" type="String[]" - picklist value for type
 
 ### Events and Actions:
 > * init: Calls helper.loadMeetings, which calls loadAllMeetings method of controller
