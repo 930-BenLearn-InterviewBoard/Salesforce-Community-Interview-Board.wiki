@@ -64,3 +64,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [FlowClose ( Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
 
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
+
+[AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
