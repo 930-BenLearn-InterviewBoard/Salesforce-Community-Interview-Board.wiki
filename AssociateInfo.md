@@ -11,6 +11,6 @@
 
 * Events
 > * Init : Call getContact Method of controller
-> * Call getContact Method of controller : Set record Id
+> * AssociateName: action="{!c.handleEvent} : Set record Id
 
 
