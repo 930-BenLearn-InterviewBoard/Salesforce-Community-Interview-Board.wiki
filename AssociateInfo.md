@@ -3,7 +3,7 @@
 * Controller: AssociateInfoController
 
 * View: 
-* > RecordForm For Contact Object
+> * RecordForm For Contact Object
 
 * Attributes:
 > * name="recordId" type="String" : Record ID of selected contact
