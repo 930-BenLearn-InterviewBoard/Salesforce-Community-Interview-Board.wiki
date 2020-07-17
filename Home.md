@@ -22,11 +22,11 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMockInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewController)
 
+[MockInterviewListController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListController)
+
 [MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
 
 [QuestionPoolApexController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionPoolApexController)
-
-[MockInterviewListController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListController)
 
 [SyncController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncController)
 
