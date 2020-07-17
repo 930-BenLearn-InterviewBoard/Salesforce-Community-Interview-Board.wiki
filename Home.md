@@ -84,3 +84,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [CompletedInterviews](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CompletedInterviews)
 
 [CreateMeeting](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeeting)
+
+[Harness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Harness)
