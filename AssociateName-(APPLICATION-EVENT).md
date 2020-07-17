@@ -7,4 +7,4 @@
 
 ### References:
 > * Handled in:
->   * AssociateName Component
+>   * AssociateInfo Component [Goto](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
