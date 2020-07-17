@@ -1,8 +1,8 @@
-
-
 ScheduleSync
 
-Interview Board Salesforce App
+Location: 
+
+* Interview Board Salesforce App
 
 Attributes:
 
