@@ -12,7 +12,7 @@
 
 ### Attributes:
 > * name="DisplayList" type="Boolean"
-> * name="isAssociate" type="Boolean" default="true"
+> * name="isAssociate" type="Boolean" default="true" - Whether to show the ability to add the question to a meeting or not
 > * name="meetings" type="Meeting__c[]"
 > * name="question" type="String"
 > * name="questionStack" type="String"
