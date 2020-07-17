@@ -15,5 +15,8 @@
 > * name="Batches" type="Account[]" description="List of Batches for drop-down"
 
 * Events and Actions:
-init: doinit calls helper getBatchData which calls fetchBatchClient method of controller
+> * init: doinit calls helper getBatchData which calls fetchBatchClient method of controller.
+> * Navigate: Table pagination
+> * onSelectChange: Change the values of table when selected value in picklist changes
+
 
