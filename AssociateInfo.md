@@ -13,7 +13,7 @@
 > * Init : Call getContact Method of controller
 
 ### Events:
-> * AssociateName: action="{!c.handleEvent} : Set record Id
->   * [Go to](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
+> * Handles:
+>   * AssociateName: action="{!c.handleEvent} : Set record Id [Go to](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
 
 
