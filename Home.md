@@ -84,6 +84,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [InterviewForceComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/InterviewForceComponent)
 
+[ManualSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ManualSync)
+
 [ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
 
 [MeetingAssignment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignment)
