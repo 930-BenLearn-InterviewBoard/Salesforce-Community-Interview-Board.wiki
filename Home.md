@@ -76,3 +76,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
 
 [BatchClientApp](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientApp)
+
+[BatchClientWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientWrapper)
