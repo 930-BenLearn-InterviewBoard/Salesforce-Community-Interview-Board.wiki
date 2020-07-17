@@ -3,9 +3,12 @@
 ### Controller: QuestionCreationController.
 
 ### View: 
-> * Input for subject and question
-> * Picklist to select meetings
+> * Input for question
+> * Picklist to select type
+> * Picklist to select stack
+> * Picklist to select meetings (if the user is an admin)
 > * Button to submit question
+> * * Fires the EmptyComponentEvent
 
 ### Attributes:
 > * name="subject" type="String"
