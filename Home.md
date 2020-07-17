@@ -38,8 +38,6 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
 
-[associate_wrapper (Empty)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/associate_wrapper)
-
 [BatchClientApp](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientApp)
 
 [BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
@@ -78,13 +76,13 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
 
-### Events
+### EVENTS
 
-[AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
+[AssociateName (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
 
-[EmptyComponentEvent (COMPONENT Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/EmptyComponentEvent-(COMPONENT-Event))
+[EmptyComponentEvent (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/EmptyComponentEvent-(COMPONENT-Event))
 
-[FlowClose ( Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
+[FlowClose (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
 
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
 
