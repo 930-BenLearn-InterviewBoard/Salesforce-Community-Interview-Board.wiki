@@ -1,3 +1,5 @@
+**SyncController**
+
 Used in:
 
 * Aura Components:
