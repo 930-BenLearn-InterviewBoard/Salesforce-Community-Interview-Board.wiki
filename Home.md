@@ -32,29 +32,19 @@ Welcome to the Interview-Board-Frontend wiki!
 
 ### AURA COMPONENTS.
 
-[UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
-
-[MockInterviewFlowLaunchHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewFlowLaunchHost)
-
-[MockInterviewPrepareWithFlowLaunch](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewPrepareWithFlowLaunch)
-
-[MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
-
-[FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
-
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
 
 [AssociateMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetings)
 
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
 
-[BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
-
 [BatchClientApp](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientApp)
 
-[BatchClientWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientWrapper)
+[BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
 
 [BatchClientlist](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientlist)
+
+[BatchClientWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientWrapper)
 
 [CompletedInterviews](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CompletedInterviews)
 
@@ -65,6 +55,16 @@ Welcome to the Interview-Board-Frontend wiki!
 [InterviewForceComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/InterviewForceComponent)
 
 [ManualSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ManualSync)
+
+[UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
+
+[MockInterviewFlowLaunchHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewFlowLaunchHost)
+
+[MockInterviewPrepareWithFlowLaunch](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewPrepareWithFlowLaunch)
+
+[MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
+
+[FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
 
 [ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
 
