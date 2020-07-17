@@ -1,15 +1,16 @@
-**associateInterviews**
+## **associateInterviews**
 
-* Controller: associateInterviewController
+### Controller: associateInterviewController
 
-* View: 
+### * View: 
 > * DataTable with meetings info.
 
-* Attributes:
+### * Attributes:
 > * name="meetings" type="Meeting__c" 
 > * name="columns" type="List" 
 
-* Events and Actions:
+### * Events and Actions:
 > * init : init. Set table colums values
-> * Handle: AssociateName	handleEvent: calls getMeetings method of the controller
+> * Handle: AssociateName	
+>   * handleEvent: calls getMeetings method of the controller
 
