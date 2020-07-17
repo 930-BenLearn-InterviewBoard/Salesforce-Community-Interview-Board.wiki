@@ -74,3 +74,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
 
 [BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
+
+[BatchClientApp](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientApp)
