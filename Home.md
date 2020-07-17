@@ -59,19 +59,11 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
 
-[EmptyComponentEvent (COMPONENT Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/EmptyComponentEvent-(COMPONENT-Event))
-
 [FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
-
-[FlowClose ( Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
-
-[FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
 
 [AssociateMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetings)
-
-[AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
 
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
 
@@ -94,3 +86,13 @@ Welcome to the Interview-Board-Frontend wiki!
 [ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
 
 [MeetingAssignment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignment)
+
+### Events
+
+[AssociateName (APPLICATION EVENT)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
+
+[EmptyComponentEvent (COMPONENT Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/EmptyComponentEvent-(COMPONENT-Event))
+
+[FlowClose ( Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
+
+[FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
