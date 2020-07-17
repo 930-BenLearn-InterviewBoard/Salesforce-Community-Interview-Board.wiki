@@ -30,26 +30,6 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [SyncController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncController)
 
-### TEST CLASSES.
-
-[AssociateMeetingsControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingsControllerTest)
-
-[BatchClientCreationTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreationTest)
-
-[BatchListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchListControllerTest)
-
-[CreateMeetingApexContTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexContTest)
-
-[CreateMockInterviewControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewControllerTest)
-
-[MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
-
-[MockInterviewsListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListControllerTest)
-
-### HELPER CLASSES
-
-[Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
-
 ### AURA COMPONENTS.
 
 [UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
@@ -103,5 +83,25 @@ Welcome to the Interview-Board-Frontend wiki!
 [FlowClose ( Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
 
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
+
+### HELPER CLASSES
+
+[Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
+
+### TEST CLASSES.
+
+[AssociateMeetingsControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingsControllerTest)
+
+[BatchClientCreationTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreationTest)
+
+[BatchListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchListControllerTest)
+
+[CreateMeetingApexContTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexContTest)
+
+[CreateMockInterviewControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewControllerTest)
+
+[MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
+
+[MockInterviewsListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListControllerTest)
 
 
