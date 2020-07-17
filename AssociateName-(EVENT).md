@@ -1,4 +1,4 @@
-**AssociateName**attribute name="AId" type="String"
+**AssociateName**
 
 * Application Event.
 
