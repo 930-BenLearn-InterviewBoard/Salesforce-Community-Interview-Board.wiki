@@ -1,0 +1,23 @@
+**AssociateWrapper**
+
+* Controller: AssociateController
+
+* View:
+> * Input Search associates + button
+> * Datatable display associates
+> * Child: AssociateInfo
+> * Child: CompletedInterviews
+> * Child: AssociateMeetings"
+
+* Attributes:
+> * "name=""SKey"" type=""String"" Search Key
+> * name=""Associate"" type=""contact[]""
+> * name=""columns"" type=""List""
+
+* Events:
+> * "registerEvent :""AssociateName"":  handleRowAction : Set Id of the selected row for the Event
+> * init: Set colums for data table
+
+
+
+
