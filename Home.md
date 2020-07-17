@@ -38,6 +38,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [AssociateWrapper](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateWrapper)
 
+[associate_wrapper (Empty)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/associate_wrapper)
+
 [BatchClientApp](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientApp)
 
 [BatchClientCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreation)
