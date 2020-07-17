@@ -90,6 +90,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
 
+[throwMeeting (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/throwMeeting-(Component-Event))
+
 ### HELPER CLASSES
 
 [Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
