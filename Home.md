@@ -12,6 +12,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [AssociateInfoController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfoController)
 
+[associateInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/associateInterviewController)
+
 [AssociateMeetingController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingController)
 
 [BatchClientCreationController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchClientCreationController)
