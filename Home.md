@@ -6,6 +6,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [ERD](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ERD)
 
+[Community Deployment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Community-Deployment)
+
 ### APEX CONTROLLERS.
 
 [AssociateController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateController)
