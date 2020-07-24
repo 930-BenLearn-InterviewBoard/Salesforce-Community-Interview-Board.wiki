@@ -31,3 +31,5 @@ Add more comments, write self documenting code.
 * Git. The more you learn about it, the less you think you know about it.
 * Parsing API responses. Handling JSON in Apex can be difficult, especially when there are nested components.
 * Why is Caliber built the way it is? The associate endpoint does not return all the associates nor does it specify which batch the associate belongs to. However, the endpoint can be called per batch, which will return only the associates for the specified batch. However, calling the API per batch slows down the process. Is there a more efficient way to get the full information?
+
+Good luck!!!d
