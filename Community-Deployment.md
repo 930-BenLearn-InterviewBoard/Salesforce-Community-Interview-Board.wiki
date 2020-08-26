@@ -9,7 +9,7 @@ This page works under the assumption that you are deploying to your org via XML 
    * Do not set up a url extension ie the url should just be the base url for the domain that you made
 * Activate the community
 * In your project files ,change the value between the < siteAdmin > and < siteGuestRecordDefaultOwner > tags with your org username in **\sites\InterviewForce.site-meta.xml
-* Run SFDX: Deploy source to org (in either the command pallet or command line)
+* Run sfdx force:source:deploy --manifest manifest/package.xml -u whateverYourUserNameIs from terminal. If you encounter errors on specific fields or objects, locate and delete the referenced items and then try again with the sfdx command.
 * Enable "Allow using standard external profiles for self-registration and user creation" under community settings in setup
    * This will let you make an external user from a contact by navigating to that contact's record page, clicking on the dropdown menu in the top right of the contact summary region of the page, and selecting "Enable custom user"
    * Give yourself a role in the org. Any role will do
