@@ -1,1 +1,1 @@
-![project ERD](https://github.com/revaturelabs/Interview-Board-Frontend/blob/master/Interview-Board-Frontend-ERD.png)
+![project ERD](https://https://github.com/revaturelabs/Interview-Board-Frontend/blob/2007-Testing/Interview-Board-Frontend-ERD.png)
