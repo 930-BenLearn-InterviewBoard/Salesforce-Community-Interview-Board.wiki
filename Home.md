@@ -52,6 +52,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [SyncController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncController)
 
+[VCCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/VCCalendarController)
+
 ### AURA COMPONENTS.
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
