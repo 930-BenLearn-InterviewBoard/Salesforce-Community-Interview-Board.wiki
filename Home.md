@@ -34,6 +34,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [FullCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FullCalendarController)
 
+[GoogleCallout](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/GoogleCallout)
+
 [MeetingAssignmentController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignmentController)
 
 [MeetingController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingController)
