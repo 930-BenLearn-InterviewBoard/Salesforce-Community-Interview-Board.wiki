@@ -1,0 +1,77 @@
+# **VCCalendarController.apxc**
+
+## **Aura Components:**
+
+* VCCalendar.cmp
+
+## **Methods:**
+
+
+* ### **getTypePickListValues**
+  * Returns a list of the stack types available for the user to choose.
+
+  * Input parameters:
+    * Nothing.
+
+  * Returns: 
+    * List<String> stackTypePicklist: A list of the available stack types.
+
+
+* ### **getMeetings**
+  * Gets the Id, Client Name, Start Time, and End Time of scheduled meetings.
+
+  * Input Parameters:
+    * Nothing.
+
+  * Returns:
+    * Map<String, meeting__c> meetingDetails: a map of the google event id paired with the specific meeting. 
+
+
+* ### **getTimeSlots**
+  * Converts start and end times associated with available time slots to a String for use in a picklist.
+  
+  * Input Parameters:
+    * Nothing.
+
+  * Returns:
+    * List<String> timeSlots: A list of timeslots created. 
+
+
+* ### **getFilteredTimeSlots**
+  *  Filters time slots and converts format for use in picklist.
+
+  * Input Parameters:
+    * String Filter: Filter for the timeslots.
+
+
+* ### **getNeedsApprovalTimeSlots**
+  * Converts start and end times associated with time slots awaiting approval to a String for use in a picklist.
+
+  * Input Parameters:
+    * Nothing.
+
+  * Returns:
+    * List<String> timeSlots: a list of available approved timeslots.
+
+
+* ### **setNeedsApprovalTimeSlots**
+  * Change the meeting status for time slots not scheduled to awaiting approval.
+
+  * Input Parameters:
+    * String fitler: Filter for the timeslots.
+
+  * Returns:
+    * List<String> timeSlots: a list of available approved timeslots.
+
+
+* ## **getProfilePerm**
+  * Determines wether the user has admin permissions to determine appropriate view.
+
+  * Input Parameters:
+    * Nothing.
+
+  * Returns: 
+    * Boolean AdminPerm: True or false for if they have administrator permissions or not. 
+  
+
+
