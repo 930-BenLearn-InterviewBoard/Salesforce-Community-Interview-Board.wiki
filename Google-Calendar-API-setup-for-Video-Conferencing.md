@@ -71,5 +71,6 @@ https://accounts.google.com/o/oauth2/auth?access_type=offline&approval_prompt=fo
 * Fulfill fields, as Remote Site URL use: https://www.googleapis.com
 
 ### Congrats! You should be able to make callouts now.
+* For making callouts, the calendar ID should match the email for the Google account. 
 * If you are having trouble, refer to the tutorial linked at the top of the page. It has images that follow these steps that are very useful.
 
