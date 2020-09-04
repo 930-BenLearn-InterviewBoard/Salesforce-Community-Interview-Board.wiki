@@ -1,23 +1,54 @@
-MeetingController.
+# **MeetingController.apxc**
 
-Used in:
-* Aura Components:
- > * MeetingCmp
+## **Aura Components:**
 
-Methods:
-* getProfilePerm: Returns a Boolean Value determining whether the user has the custom permission assigned to their profile to the JavaScript Controller.
-> * No input parameters.
-> * Returns a Boolean Value.
 
-* createEvent: Makes a REST Api Callout using the Google Calendar Api to create a new Google Meets meeting using parameters from the MeetingComponent.
-> * Input: String meetId, String sum, DateTime startDate, DateTime endDate.
-> * No Return Value
+  * MettingCmp.cmp
 
-* createTimeslots: Creates a new meeting with a 'Available Time Slot' name to be replaced when an interviewer confirms an interview.
-> * Input: DateTime startTime, DateTime endTime, String tStack.
-> * Returns numTimeslot 
+## **Methods:**
 
-* getActiveStacks: Returns a List of Strings of stack picklist values depending on whether they are active.
-> * No input parameters.
-> * Returns a list of Strings named activeStacks
 
+
+* ### **getProfilePerm**
+  * Gets the profile permissions of the user. 
+
+  * Input parameters:
+    * Nothing. 
+
+  * Returns:
+    * Boolean AdminPerm: Checks whether or not a user has the Admin Permissions. 
+
+
+* ### **createEvent**
+  * The method creates the event in Google and updates the same event in Salesforce.
+
+  * Input Parameters:
+    * String meetID: The Id for the particular meeting.
+    * String sum: The name of the meeting.
+    * DateTime startDate: The start date and time of the meeting.
+    * DateTime endDate: The end date and time of the meeting.
+
+  * Returns:
+    * Nothing. 
+
+
+* ### **createTimeSlots:**
+  * Creates the timeslots that an interviewee can then select. It will break up the given time that the interview selects out into hour chunks. 
+
+  * Input Parameters:
+    * DateTime startTime: The start date and time of the time chunk.
+    * DateTime endTime: The end date and time of the time chunk.
+    * String tStack: The learning stack that the interview can select for the timeslots. This determines the content of the interview.
+
+  * Returns: 
+    * Integer numTimeslot: The number of timeslots that were created. 
+
+
+* ### **getActiveStacks:**
+  * Gets and returns the active stacks that an interviewer or interviewee can select to interview on.
+
+  * Input Parameters:
+    * Nothing.
+
+  * Returns:
+    * List<String> activeStacks: The list of all active stacks in the org/meeting.
