@@ -32,7 +32,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [completedInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/completedInterviewController)
 
-[FullCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FullCalendar)
+[FullCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FullCalendarController)
 
 [MeetingAssignmentController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignmentController)
 
