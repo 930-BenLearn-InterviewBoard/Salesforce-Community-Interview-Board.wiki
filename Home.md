@@ -84,6 +84,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MeetingAssignment](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignment)
 
+[MeetingCmp](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingCmp)
+
 [MeetingTiles](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingTiles)
 
 [MockInterviewFlowLaunchHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewFlowLaunchHost)
