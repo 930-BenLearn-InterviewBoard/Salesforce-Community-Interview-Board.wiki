@@ -52,3 +52,12 @@
 
   * Returns:
     * List<String> activeStacks: The list of all active stacks in the org/meeting.
+
+* ### **getEvent**
+  * The method returns the Google Meets hangout link of a Meeting__c record by querying for the Google_Event_Id__c field based off its meeting id.
+
+  * Input Parameters:
+    * String meetingId: The Id for the particular meeting.
+
+  * Returns:
+    * meetLink: A string variable that converts the 'hangoutLink' of the Google Calendar Api into a useable string.
