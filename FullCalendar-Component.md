@@ -1,4 +1,4 @@
-## **fullCalendar**
+## **FullCalendar**
 
 ### Controller: FullCalendarController
 
