@@ -76,7 +76,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMeeting](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeeting)
 
-[fullCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/fullCalendar-Component)
+[FullCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/fullCalendar-Component)
 
 [FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
 
