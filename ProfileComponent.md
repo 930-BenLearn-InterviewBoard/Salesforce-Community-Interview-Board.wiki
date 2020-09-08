@@ -29,5 +29,6 @@
 * ProfileComponentController.js and ProfileComponentHelper.js
 
 > These two JavaScript files have multiple function which is used to callout the methods in Apex Controller to find all information that we want to display in component.
-ProfileComponent.css
+
+* ProfileComponent.css
 > This component is used to style the way information is displayed in ProfileComponent.
