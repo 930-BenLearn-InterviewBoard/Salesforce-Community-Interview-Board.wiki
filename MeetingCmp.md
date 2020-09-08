@@ -7,9 +7,11 @@
 
 ### Actions:
 > * doInit: Makes callout to apex controller 'MeetingController' to get boolean return value.
-> * confirmTimeslot: Action to send start time, end time, and stack to meetingController to create new time slots.
+> * goToMeeting: Action that passes a meetingId parameter to the getEvent Method in 'MeetingController' and opens the Google Meets room in a new tab.
 > * createGoogleMeets:  Action to get values from component UI and pass them to Meeting Component Apex controller, creating related google meets meeting.
 > * setStack: Action that sets the value of the stack in the meetingCmp User interface.
+> * confirmTimeslot: Action to send start time, end time, and stack to meetingController to create new time slots.
+
 
 ***
 ## Overview
