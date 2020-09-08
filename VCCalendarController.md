@@ -79,18 +79,25 @@
     * String filter: Filter for the time slots.
 
   * Returns:
-    * ID eventId: the id of an individual meeting record that has a google event Id.
+    * ID eventId: the id of an individual meeting record that has a Google event Id.
 
-* ### **getApprovalId**
-  * Gets all meeting ids for meetings where their status is 'Awaiting Approval' that don't have a google_event_id yet and updates their name to 'Scheduled' when certain conditions are met.
+* ### **hasScheduledMeetings**
+  * Counts the number of Meetings in the database that have a Google event Id (field is not null). 
 
   * Input Parameters:
-    * String filter: Filter for the time slots.
+    * None.
 
   * Returns:
-    * ID eventId: the id of an individual meeting record that has been updated to scheduled.
+    * Boolean True/False: Returns true if the count is greater than zero and false if it is not. 
 
+* ### **hasUnScheduledMeetings**
+  * Counts the number of Meetings in the database that do not have a Google event Id (field is null). 
 
+  * Input Parameters:
+    * None.
+
+  * Returns:
+    * Boolean True/False: Returns true if the count is greater than zero and false if it is not. 
 
 * ### **getProfilePerm**
   * Determines whether the user has admin permissions to determine appropriate view.
