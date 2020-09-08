@@ -1,4 +1,4 @@
-# ProfileApex 
+ProfileApex 
 
 * Used in:
 
@@ -25,16 +25,21 @@ Methods:
 > * Used for: This method is used to find out current username.
 
 * GetSubTech:
-Input: No Arguments.
-Output: Return Map<string,integer>.
-Used for: This method is used to find highest Sub_Tech score of completed Challenge.
-•	GetPrimaryTech:
-Input: No Arguments.
-Output: Return Map<string,integer>.
-Used for: This method is used to find lowest Primary_Tech score of completed Sub_Tech.
-•	GetStackTech:
-Input: No Arguments.
-Output: Return Map<string,integer>.
-Used for: This method is used to find lowest score for Stack of completed Primary_Tech.
+
+> * Input: No Arguments.
+> * Output: Return Map<string,integer>.
+> * Used for: This method is used to find highest Sub_Tech score of completed Challenge.
+
+* GetPrimaryTech:
+
+> * Input: No Arguments.
+> * Output: Return Map<string,integer>.
+> * Used for: This method is used to find lowest Primary_Tech score of completed Sub_Tech.
+
+* GetStackTech:
+
+> * Input: No Arguments.
+> * Output: Return Map<string,integer>.
+> * Used for: This method is used to find lowest score for Stack of completed Primary_Tech.
 
 
