@@ -7,6 +7,9 @@
 
 ### Actions:
 > * afterScriptsLoaded : Calls necessary methods to populate and render the FullCalendar view
+> * loadDataToCalendar : Method that fills in necessary variables to successfully render the FullCalendar as well as adding in event click functionality (with redirect to record detail page) and event render (to add classes for styling).
+> * transformToFullCalendarFormat : Adds all meetings as events in the calendar while adding the necessary string to URL to set classes in loadDataToCalendar.
+> * fetchEvents : Calls the getMeetings function in the Apex Controller and calls the necessary helper functions to render the FullCalendar.cmp
 
 ---
 
