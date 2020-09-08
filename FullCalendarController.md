@@ -13,6 +13,6 @@
     * Nothing.
 
   * Returns:
-    * List<Meeting__c>: A list of meeting records with the EndDateTime (End of the meeting), StartDateTime (Start of the meeting), and Google_Event_Id (ID for the Google Event).
+    * List<Meeting__c>: A list of meeting records with the EndDateTime (End of the meeting), StartDateTime (Start of the meeting), Meeting_Status, and Google_Event_Id (ID for the Google Event).
 
 
