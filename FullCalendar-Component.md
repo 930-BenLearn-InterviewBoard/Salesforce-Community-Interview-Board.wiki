@@ -33,4 +33,4 @@ The component uses the static resource called **FullCalendarJs**, an uploaded .z
 These two Javascript files will be automatically called upon successful load of the scripts. They will then interact with the **FullCalendarController.apxc** to get a list of all Meeting__c records before displaying those records in the Calendar. 
 
 ### FullCalendar.css
-The .css file will change any past events to gray.
+The .css file will change any past events to dark gray, not scheduled events to light gray, awaiting approval events to blue, and scheduled events to orange.
