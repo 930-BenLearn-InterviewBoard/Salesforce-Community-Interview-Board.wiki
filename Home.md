@@ -12,6 +12,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [Google Calendar API setup for Video Conferencing](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Google-Calendar-API-setup-for-Video-Conferencing)
 
+ [Quiz App Setup](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Quiz-App-Setup) 
 ### APEX CONTROLLERS.
 
 [AssociateController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateController)
