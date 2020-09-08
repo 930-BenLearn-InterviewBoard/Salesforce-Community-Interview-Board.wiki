@@ -112,6 +112,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [VCCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/VCCalendar)
 
+[ChildComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ChildComponent)
+
 [ProfileComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ProfileComponent)
 
 ### EVENTS
