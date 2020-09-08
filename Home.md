@@ -150,7 +150,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MeetingAssignmentControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignmentControllerTest)
 
-[MeetingControllerTest] (https://github.com/revaturelabs/Interview-Board-Frontend/wiki/_new)
+[MeetingControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/_new)
 
 [MockInterviewsListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewsListControllerTest)
 
