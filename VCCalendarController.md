@@ -58,14 +58,42 @@
   * Change the meeting status for time slots not scheduled to awaiting approval.
 
   * Input Parameters:
-    * String fitler: Filter for the timeslots.
+    * String filter: Filter for the time slots.
 
   * Returns:
-    * List<String> timeSlots: a list of available approved timeslots.
+    * List<String> timeSlots: a list of available approved time slots.
+
+* ### **getApprovalId**
+  * Gets all meeting ids for meetings where their status is 'Awaiting Approval' that don't have a google_event_id yet and updates their name to 'Scheduled' when certain conditions are met.
+
+  * Input Parameters:
+    * String filter: Filter for the time slots.
+
+  * Returns:
+    * ID eventId: the id of an individual meeting record that has been updated to scheduled.
+
+* ### **getId**
+  * Gets all meeting ids for meetings that are already created in the Google Calendar.
+
+  * Input Parameters:
+    * String filter: Filter for the time slots.
+
+  * Returns:
+    * ID eventId: the id of an individual meeting record that has a google event Id.
+
+* ### **getApprovalId**
+  * Gets all meeting ids for meetings where their status is 'Awaiting Approval' that don't have a google_event_id yet and updates their name to 'Scheduled' when certain conditions are met.
+
+  * Input Parameters:
+    * String filter: Filter for the time slots.
+
+  * Returns:
+    * ID eventId: the id of an individual meeting record that has been updated to scheduled.
 
 
-* ## **getProfilePerm**
-  * Determines wether the user has admin permissions to determine appropriate view.
+
+* ### **getProfilePerm**
+  * Determines whether the user has admin permissions to determine appropriate view.
 
   * Input Parameters:
     * Nothing.
