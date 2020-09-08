@@ -108,6 +108,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [UpcomingMeetings](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpcomingMeetings)
 
+[VCCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/VCCalendar)
+
 ### EVENTS
 
 [AssociateName (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
