@@ -148,6 +148,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMockInterviewControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewControllerTest)
 
+[FullCalendarControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FullCalendarControllerTest)
+
 [InterviewQuestionsTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/InterviewQuestionsTest)
 
 [MeetingAssignmentControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MeetingAssignmentControllerTest)
