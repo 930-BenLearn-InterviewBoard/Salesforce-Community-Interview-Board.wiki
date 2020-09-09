@@ -55,6 +55,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [VCCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/VCCalendarController)
 
+[ChallengeController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ChallengeController)
+
 [ProfileApex](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ProfileApex)
 ### AURA COMPONENTS.
 
