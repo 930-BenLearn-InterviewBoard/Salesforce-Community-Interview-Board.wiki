@@ -18,7 +18,7 @@ Methods:
 > * Output: Detail of Challenges.
 > * Used for: This method is used to display the detail of Challenges based on SubTech selected
 
-* challengecompleted:
+* Challengecompleted:
 
 > * Input: ChallengeName.
 > * Output: Returns message(Successfully updated, already Up-to date, completed successfully) based on the operation performed.
