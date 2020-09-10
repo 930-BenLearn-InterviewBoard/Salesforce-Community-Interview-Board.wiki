@@ -138,7 +138,9 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [SyncUtility](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncUtility)
 
-### TEST CLASSES.
+[MeetingUtility](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/MeetingUtility)
+
+### TEST CLASSES
 
 [AssociateMeetingsControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateMeetingsControllerTest)
 
