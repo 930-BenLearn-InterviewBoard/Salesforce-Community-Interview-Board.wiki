@@ -1,5 +1,7 @@
 # **GoogleCallout.apxc**
 
+Does not get used, but is a good reference for understanding how the callouts work.
+
 ## **Methods:**
 
 * ### **createEvent**
