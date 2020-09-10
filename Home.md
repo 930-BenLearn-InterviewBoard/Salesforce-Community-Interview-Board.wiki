@@ -15,7 +15,7 @@ Welcome to the Interview-Board-Frontend wiki!
 [Google Calendar API setup for Video Conferencing](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Google-Calendar-API-setup-for-Video-Conferencing)
 
  [Quiz App Setup](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Quiz-App-Setup) 
-### APEX CONTROLLERS.
+### APEX CONTROLLERS
 
 [AssociateController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateController)
 
@@ -60,7 +60,7 @@ Welcome to the Interview-Board-Frontend wiki!
 [ChallengeController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ChallengeController)
 
 [ProfileApex](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ProfileApex)
-### AURA COMPONENTS.
+### AURA COMPONENTS
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
 
@@ -169,5 +169,5 @@ Welcome to the Interview-Board-Frontend wiki!
 [VCCallendarControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/VCCallendarControllerTest)
 
 
-### LIGHTNING WEB COMPONENTS.
+### LIGHTNING WEB COMPONENTS
 
