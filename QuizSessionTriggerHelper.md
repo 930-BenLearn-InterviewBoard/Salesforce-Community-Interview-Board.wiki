@@ -1,1 +1,1 @@
-This class contains the with sharing keyword, meaning that all records used in this class will be run in the user context.
+This class contains the with sharing keyword, meaning that all records used in this class will be run in the user context, and only use records the user has access to. It contains two methods for the two different contexts it can be called from, before update and after update. 
