@@ -75,6 +75,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService)
 
+[QuizController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizController)
+
 [UserStackTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/UserStackTriggerHelper)
 
 ### AURA COMPONENTS
