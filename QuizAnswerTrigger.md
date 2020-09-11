@@ -1,0 +1,1 @@
+This is a simple trigger that occurs before a Quiz_Answer__c record is inserted into the database. If the change made is a before insert trigger, it will then call upon the QuizAnswerTriggerHelper method beforeInsert, with the parameter Trigger.new.
