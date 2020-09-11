@@ -75,6 +75,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
 
+[QuizSession](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSession)
+
 [QuizQuestionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizQuestionService)
 
 [QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService)
