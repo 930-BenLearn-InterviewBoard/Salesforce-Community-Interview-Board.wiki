@@ -2,7 +2,7 @@
 
 Used in:
 
-> * Component
+> * displayChallenges
 
 Methods:
 
@@ -21,5 +21,11 @@ Methods:
 * Challengecompleted:
 
 > * Input: ChallengeName.
+> * Output: Returns message(Successfully updated, already Up-to date, completed successfully) based on the operation performed.
+> * Used for: This method is used to send conformation of the operation that has performed. 
+
+* Chalcomp:
+
+> * Input: Challenge ID.
 > * Output: Returns message(Successfully updated, already Up-to date, completed successfully) based on the operation performed.
 > * Used for: This method is used to send conformation of the operation that has performed. 
