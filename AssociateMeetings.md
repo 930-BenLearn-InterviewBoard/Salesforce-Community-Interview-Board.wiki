@@ -1,6 +1,6 @@
 **AssociateMeetings**
 
-* Controller: AssociateMeetingsController
+* Controller: [AssociateMeetingsController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateMeetingController)
 
 * View: DataTable with meetings info.
 
