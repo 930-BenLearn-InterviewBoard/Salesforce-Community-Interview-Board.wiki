@@ -1,4 +1,4 @@
-_# **QuizSessionService**_
+_**QuizSessionService**_
 
 _This is an Apex class used for interacting with [Quiz Session](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Session__c) data._
 
