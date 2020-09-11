@@ -1,6 +1,3 @@
-Documentation
-=============
-
 Future Implementation Using Pre-existing Code
 ---------------------------------------------
 
