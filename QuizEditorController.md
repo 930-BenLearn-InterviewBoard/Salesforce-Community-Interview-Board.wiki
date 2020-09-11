@@ -1,6 +1,6 @@
 # **QuizEditorController**
 
-This is an Apex class used for querying for a list of [Quiz Questions](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Question__c) and saving questions that the User selects in the LWC to the Quiz Session.
+This is an Apex class used for querying for a list of [Quiz Questions](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Question__c) and saving questions that the User selects in the LWC to the [Quiz Session](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Session__c).
 
 ## Used in
 
