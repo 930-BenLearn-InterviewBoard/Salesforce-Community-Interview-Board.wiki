@@ -3,7 +3,7 @@
 Used in:
 
 * Aura Components:
-> * AssociateWrapper.
+> * [AssociateWrapper.](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateWrapper)
 
 Methods:
 
