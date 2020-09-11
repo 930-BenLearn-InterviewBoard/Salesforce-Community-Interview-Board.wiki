@@ -143,4 +143,4 @@ The code is commented, but all we really did was follow the instructions on the 
 We ran into an error that didn't allow for the socket to initialize, (event is deprecated) but otherwise this is the logic we took from the blog. LWC cannot hold an aura component, but an aura component can hold a LWC. So all that needs to be done is get the socket working and stick it in the Aura chat component, and you should be set to go.
 
 ## What if I don't want to use this method for creating multiple sessions? 
-If you want to use the existing quiz app game for multi sessions, we have left behind some reccomendations here.
+If you want to use the existing quiz app game for multi sessions, we have left behind some reccomendations [here](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Creating-multi-session,-multiplayer-games-with-existing-Quiz-App-game).
