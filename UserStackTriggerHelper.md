@@ -1,7 +1,7 @@
 **UserStackTriggerHelper.**
 
 Related Trigger
-* UserStackTrigger
+* [UserStackTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/UserStackTrigger)
 
 Methods
 * createComplete
