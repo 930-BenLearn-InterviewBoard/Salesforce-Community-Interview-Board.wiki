@@ -1,6 +1,6 @@
 # **QuizQuestionService**
 
-This is an Apex class used in the [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController) Apex class for querying for a list of Quiz Questions based on `Stack` provided.
+This is an Apex class used in the [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController) Apex class for querying for a list of [Quiz Questions](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Question__c) based on `Stack` provided.
 
 ## Used in
 
@@ -8,7 +8,7 @@ This is an Apex class used in the [QuizEditorController](https://github.com/reva
 > * [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
 
 ### Lightning Web Components:
-> * [questionPicker]
+> * [questionPicker](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/questionPicker)
 
 ## Methods
 
