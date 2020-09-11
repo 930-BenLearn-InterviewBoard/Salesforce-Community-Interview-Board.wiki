@@ -73,6 +73,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuizQuestionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizQuestionService)
 
+[QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService)
+
 ### AURA COMPONENTS
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
