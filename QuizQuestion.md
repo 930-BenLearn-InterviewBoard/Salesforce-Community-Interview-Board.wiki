@@ -1,4 +1,4 @@
-**AssignStacksPageController.**
+**QuizQuestion.**
 
 Used in:
 
