@@ -179,7 +179,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 ### TRIGGERS
 
-
+[UserStackTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/UserStackTrigger)
 
 ### LIGHTNING WEB COMPONENTS
 
