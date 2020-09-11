@@ -1,6 +1,6 @@
-# **QuizSessionService**
+_# **QuizSessionService**_
 
-This is an Apex class used for interacting with [Quiz Session](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Session__c) data.
+_This is an Apex class used for interacting with [Quiz Session](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Session__c) data._
 
 ## Used in
 
@@ -9,7 +9,7 @@ This is an Apex class used for interacting with [Quiz Session](https://github.co
 > * [QuizController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizController)
 > * [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
 > * [QuizPostInstallScript](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizPostInstallScript)
-> * [QuizSessionHelper]
+> * [QuizSessionHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionHelper)
 > * [QuizSessionTriggerHelper]
 
 ## Methods
