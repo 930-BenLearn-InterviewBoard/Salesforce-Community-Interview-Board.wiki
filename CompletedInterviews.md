@@ -1,6 +1,6 @@
 **CompletedInterviews**
 
-* Controller: completedInterviewController
+* Controller: [completedInterviewController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/completedInterviewController)
 
 * View: 
 > * DataTable with meetings info
