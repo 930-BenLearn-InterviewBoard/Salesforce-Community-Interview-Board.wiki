@@ -216,7 +216,7 @@ Welcome to the Interview-Board-Frontend wiki!
 ### LIGHTNING WEB COMPONENTS
 
 [questionPicker](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/questionPicker)
-
+[leaderBoardAllTime](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/leaderBoardAllTime)
 
 
 ### FLOWS
