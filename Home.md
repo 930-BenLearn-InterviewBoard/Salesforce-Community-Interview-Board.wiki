@@ -81,6 +81,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 ### AURA COMPONENTS
 
+[AssignStacksPage](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssignStacksPage)
+
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
 
 [associateInterviews](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/associateInterviews)
