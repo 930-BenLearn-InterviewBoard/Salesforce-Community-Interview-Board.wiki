@@ -55,6 +55,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuestionPoolApexController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionPoolApexController)
 
+[SessionController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/SessionController)
+
 [SyncController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/SyncController)
 
 [VCCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/VCCalendarController)
