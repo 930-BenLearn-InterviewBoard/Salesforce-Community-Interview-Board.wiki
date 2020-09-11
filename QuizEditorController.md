@@ -1,0 +1,22 @@
+# **QuizEditorController**
+
+This is an Apex class used for querying for a list of Quiz Questions and saving questions that the User selects in the LWC to the Quiz Session.
+
+## Used in
+
+### Lightning Web Components:
+> * [questionPicker]
+
+## Methods
+
+* **getAllQuestions:** Calls out to the `getQuestions` method in the [QuizQuestionService] Apex class, providing it with a `Stack` choice made by the User in the LWC.
+> * Input: String stack
+> * Returns List<QuizQuestions>
+
+* **setSessionQuestions:** Calls out to the `setSessionQuestions` method in the [QuizSessionService] Apex class, providing it with session Id as well as a list of question Ids.
+> * Inputs: ID sessionId, List<Id> questionIds
+> * Returns void
+
+* **getSessionQuestionIds:** Calls out to the `getSessionQuestions` method in the [QuizSessionService] Apex class, providing it with session Id.
+> * Inputs: ID sessionId
+> * Returns List<Id> questionIds
