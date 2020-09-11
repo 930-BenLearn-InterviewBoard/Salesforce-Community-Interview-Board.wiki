@@ -7,7 +7,7 @@
 > * Datatable display associates
 > * Child: [AssociateInfo](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateInfo)
 > * Child: [CompletedInterviews](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/CompletedInterviews)
-> * Child: AssociateMeetings"
+> * Child: [AssociateMeetings](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateMeetings)
 
 * Attributes:
 > * "name=""SKey"" type=""String"" Search Key
