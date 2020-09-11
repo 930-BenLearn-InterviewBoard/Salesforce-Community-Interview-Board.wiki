@@ -2,12 +2,12 @@ This class is called from QuizAnswerTrigger, and will be called in the context o
 
 Next, you go into the for loop and check for duplicate answers using the map you made. If it's a duplicate, nothing happens and an error is thrown. If not, the timestamp on the Quiz_Answer__c object is updated.
 
-**AnswerQuestionTriggerHelper.**
+**QuizAnswerTriggerHelper.**
 
 Related Trigger
-* [AnswerQuestionTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AnswerQuestionTrigger)
+* [QuizAnswerTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTrigger)
 
 Methods
-* createComplete
-> * Input: List of User_Stack__c
-> * Summary: This Method goes through Stack->Stack Tech->Primary Tech->Sub Tech->Challenges and creates Completion records using the list of Challenges and List of Users to fill their respective fields in Completion__c 
+* beforeInsert
+> * Input: List of Quiz_Question__c
+> * Summary: This method will go through and get a set of all unique user answers in the system and use them to make a map. Then, it will loop through and add a timestamp to all quiz answers that are not duplicates.
