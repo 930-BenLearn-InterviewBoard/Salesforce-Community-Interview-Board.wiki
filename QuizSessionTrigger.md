@@ -1,0 +1,1 @@
+This trigger is associated with the Quiz_Session__c object in the Salesforce org, and will fire on both before and after triggers. In both instances, it will call QuizSessionTriggerHelper method. Then, it will call the appropriate method based on whether the trigger was a before trigger or after trigger.
