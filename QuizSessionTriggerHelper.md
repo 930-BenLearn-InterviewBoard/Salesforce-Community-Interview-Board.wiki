@@ -1,0 +1,1 @@
+This class contains the with sharing keyword, meaning that all records used in this class will be run in the user context.
