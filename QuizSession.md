@@ -1,5 +1,5 @@
 Used in:
-* Creating test Data
+* Assigning a Quiz_Session__c object into the QuizSession object that can be used in Aura components. 
 
 Methods:
 * QuizSessions: Runs a a constructor to assign values to it's variables.
