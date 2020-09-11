@@ -1,1 +1,8 @@
-This trigger is associated with the Quiz_Session__c object in the Salesforce org, and will fire on both before and after triggers. In both instances, it will call QuizSessionTriggerHelper method. Then, it will call the appropriate method based on whether the trigger was a before trigger or after trigger.
+**QuizSessionTrigger.**
+
+* Related Object
+> * Quiz_Session__c
+
+* Called Apex Classes
+> * (before insert)[QuizSessionTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionTriggerHelper): Calls the before insert method.
+> * (after insert)[QuizSessionTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionTriggerHelper): Calls the after insert method.
