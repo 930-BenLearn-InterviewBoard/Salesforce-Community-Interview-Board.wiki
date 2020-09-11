@@ -60,6 +60,9 @@ Welcome to the Interview-Board-Frontend wiki!
 [ChallengeController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ChallengeController)
 
 [ProfileApex](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ProfileApex)
+
+[QuizAbstractDataService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAbstractDataService)
+
 ### AURA COMPONENTS
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
@@ -119,8 +122,6 @@ Welcome to the Interview-Board-Frontend wiki!
 [ChildComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ChildComponent)
 
 [ProfileComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ProfileComponent)
-
-[QuizAbstractDataService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAbstractDataService)
 
 ### EVENTS
 
