@@ -3,7 +3,7 @@
 Used in:
 
 * Aura Components:
-> * AssociateInfo.
+> * [AssociateInfo.](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateInfo)
 
 Methods:
 
