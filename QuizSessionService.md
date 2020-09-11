@@ -8,7 +8,7 @@ This is an Apex class used for interacting with [Quiz Session](https://github.co
 > * [QuizAnswerService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerService)
 > * [QuizController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizController)
 > * [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
-> * [QuizPostInstallScripts]
+> * [QuizPostInstallScript](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizPostInstallScript)
 > * [QuizSessionHelper]
 > * [QuizSessionTriggerHelper]
 
