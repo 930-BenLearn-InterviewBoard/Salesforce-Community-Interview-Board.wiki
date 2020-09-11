@@ -1,1 +1,3 @@
-Quiz Session is a simple class in the org. It contains three variables, phase, id, and questionId. Id and questionId are 
+Quiz Session is a simple class in the org. It contains three variables, phase, id, and questionId. Id and questionId are fields from the original quiz app, but phase is something created by us to track which "phase" a session is in currently, such as in registration or displaying the game results. 
+
+The only method in the class is a constructor called when the class is created, that assigns the variables based on an input parameter of a Quiz_Session__c object. 
