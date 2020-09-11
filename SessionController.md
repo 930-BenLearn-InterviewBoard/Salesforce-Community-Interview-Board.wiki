@@ -9,6 +9,6 @@
  * Returns List.
 
 ###  getSession: Checks for quizzes of the day and notifies user if the schedule is empty.
- * Input: Session record ID 
+ * Input: Session record ID. 
  * Returns List.  
 
