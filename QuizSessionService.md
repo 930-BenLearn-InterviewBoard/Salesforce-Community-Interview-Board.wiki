@@ -1,6 +1,6 @@
 # **QuizSessionService**
 
-This is an Apex class used for interacting with session data.
+This is an Apex class used for interacting with [Quiz Session](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Session__c) data.
 
 ## Used in
 
@@ -17,7 +17,7 @@ This is an Apex class used for interacting with session data.
 * **getQuizSession:** Executes a SOQL query getting current session information
 > * Returns Quiz_Session_c along with `Id`, `Phase`, and `Current Question` fields
 
-* **getCurrentQuestion:** Executes a SOQL query getting session's current question
+* **getCurrentQuestion:** Executes a SOQL query getting session's current [Quiz Question](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz_Question__c)
 > * Input: Id sessionId
 > * Returns Quiz_Question_c
 
