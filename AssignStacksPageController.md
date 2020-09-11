@@ -3,7 +3,7 @@
 Used in:
 
 * Aura Components:
-> * AssignStacksPage.
+> * [AssignStacksPage.](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssignStacksPage)
 
 Methods:
 
