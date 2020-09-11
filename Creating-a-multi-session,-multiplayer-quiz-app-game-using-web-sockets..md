@@ -3,7 +3,8 @@
 ## TL;DR:
 Aura components weren't able to get the socket up and running. So we decided to get the sockets running inside a LWC, and put the LWC inside the Aura component. The Aura component already has a way of rendering information. All that needs to be done is set up the socket, send out an emission upon user submit (by pressing the ENTER key), and rerender the UI of the other users who are listening and handling for emissions.
 This was built out with a messaging component, but you can easily translate it into a answer-choosing game.
-NOTE: This method is best for building out a quiz app game from **scratch** . If you want to use the existing quiz app game for multi sessions, we have left behind some recommendations [here](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Creating-multi-session,-multiplayer-games-with-existing-Quiz-App-game).
+
+**NOTE**: This method is best for building out a quiz app game from **scratch** . If you want to use the existing quiz app game for multi sessions, we have left behind some recommendations [here](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Creating-multi-session,-multiplayer-games-with-existing-Quiz-App-game).
 
 ## The Plan
 
