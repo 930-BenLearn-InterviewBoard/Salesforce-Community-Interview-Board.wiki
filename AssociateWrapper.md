@@ -5,7 +5,7 @@
 * View:
 > * Input Search associates + button
 > * Datatable display associates
-> * Child: AssociateInfo
+> * Child: [AssociateInfo](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateInfo)
 > * Child: CompletedInterviews
 > * Child: AssociateMeetings"
 
