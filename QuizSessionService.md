@@ -10,7 +10,7 @@ _This is an Apex class used for interacting with [Quiz Session](https://github.c
 > * [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
 > * [QuizPostInstallScript](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizPostInstallScript)
 > * [QuizSessionHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionHelper)
-> * [QuizSessionTriggerHelper]
+> * [QuizSessionTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTriggerHelper)
 
 ## Methods
 
