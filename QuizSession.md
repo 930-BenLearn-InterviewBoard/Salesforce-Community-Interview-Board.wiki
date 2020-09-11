@@ -1,0 +1,1 @@
+Quiz Session is a simple class in the org. It contains three variables, phase, id, and questionId. Id and questionId are 
