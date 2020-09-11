@@ -13,10 +13,10 @@ This is an Apex class used for querying for a list of Quiz Questions and saving 
 > * Input: String stack
 > * Returns List<QuizQuestions>
 
-* **setSessionQuestions:** Calls out to the `setSessionQuestions` method in the [QuizSessionService] Apex class, providing it with session Id as well as a list of question Ids.
+* **setSessionQuestions:** Calls out to the `setSessionQuestions` method in the [QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService) Apex class, providing it with session Id as well as a list of question Ids.
 > * Inputs: ID sessionId, List<Id> questionIds
 > * Returns void
 
-* **getSessionQuestionIds:** Calls out to the `getSessionQuestions` method in the [QuizSessionService] Apex class, providing it with session Id.
+* **getSessionQuestionIds:** Calls out to the `getSessionQuestions` method in the [QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService) Apex class, providing it with session Id.
 > * Inputs: ID sessionId
 > * Returns List<Id> questionIds
