@@ -1,0 +1,13 @@
+Documentation
+=============
+
+Future Implementation Using Pre-existing Code
+---------------------------------------------
+
+During the development process of the Quiz App, our team attempted to implement the possibility of having multiple sessions available to users. We explored this in two ways: websockets and changing pre-existing code. This documentation will delve into the process of using pre-existing code to run multiple sessions in the Quiz App.
+
+The main classes we worked with were the Quiz Session, Quiz Settings, and the Quiz Settings Service classes. We attempted to utilize if statements to separate the different sessions; if a session was currently open and running, the conditional statement would go to the next session and display that to the users. However, we found that the Quiz App itself only allows one session to exist at any given. Additionally, we were using a session counter to increment and decrement to move through the conditional statement, based on a session opening or closing. While we were able to identify when a session was opened, and move through the if statement, we were not able find any point in which the session was actually closed when the game finished, thus preventing us from decrementing the session counter. Furthermore, we found that when a second user attempts to access the Quiz App while a session is running, they will automatically be added to the current session without registration, which defeats the purpose of the registration, as well as opening up security issues for the future. 
+
+For future implementation, we've concluded that adding an additional LWC page before the game registration would be beneficial. The additional page would function as a lobby, where users can see all the open quiz sessions, and choose the appropriate one they would like to join. Additionally, by using a lobby, developers can add the close functionality to the quiz sessions so that the quizzes will not show up in the lobby if closed, or being used. Clicking on an open session would take users to the current home screen, where the link to the quiz and QR code is displayed, along with the registered names and leaderboard. The game would then continue as normal.
+
+A limitation to this implementation would be knowledge in LWC. Since the creation of an extra page requires extensive LWC usage, the creation of this lobby page is, and has proven, quite difficult without LWC knowledge. Should LWC be added to the curriculum, this implementation would be feasible, but without it, extensive badgework and time may be needed to implement this aspect. 
