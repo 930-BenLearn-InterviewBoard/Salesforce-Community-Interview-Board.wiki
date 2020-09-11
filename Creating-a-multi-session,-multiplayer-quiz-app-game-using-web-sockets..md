@@ -1,4 +1,4 @@
-# UNFINISHED, UNUSED BUT STILL USEFUL ATTEMPT AT CREATING A MULTIPLAYER(WITH SINGLE PLAYER OPTION), MULTI SESSION GAME
+**UNFINISHED, UNUSED BUT STILL USEFUL ATTEMPT AT CREATING A MULTIPLAYER(WITH SINGLE PLAYER OPTION), MULTI SESSION GAME**
 
 ## TL;DR:
 Aura components weren't able to get the socket up and running. So we decided to get the sockets running inside a LWC, and put the LWC inside the Aura component. The Aura component already has a way of rendering information. All that needs to be done is set up the socket, send out an emission upon user submit (by pressing the ENTER key), and rerender the UI of the other users who are listening and handling for emissions.
@@ -47,11 +47,10 @@ If you would like to follow that approach, simply create a custom object named "
 
 Here is the code:
 
-chat.cmp 
+**chat.cmp **
 
-`
-<aura:component controller="chatController">
 
+    <aura:component controller="chatController">
     <aura:attribute type="String" name="userInput" default="" />
     <aura:attribute type="List" name="allPosts" />
     <aura:attribute type="Boolean" name="allPostsCalled" default="false"/>
@@ -67,13 +66,10 @@ chat.cmp
     </lightning:input>   
     
     <lightning:button name="Enter" label="Enter" onclick="{!c.submit}" />
-    
-</aura:component>
-`
+    </aura:component>
 
-chatController.js
+**chatController.js**
 
-`
 ({
     submit : function(component, event, helper) {
         let userInput = component.get("v.userInput");
@@ -96,11 +92,9 @@ chatController.js
         helper.pageRefresh(component); 
     }
 })
-`
 
-chatHelper.js
+**chatHelper.js**
 
-`
 ({
 	pageRefresh : function(component) {
 		let getAction = component.get("{!c.getPosts}")
@@ -114,13 +108,12 @@ chatHelper.js
         });
         $A.enqueueAction(getAction);}
 })
-`
+
 
 Here's the apex controller that the chat.cmp component calls.
 
-chatController.apxc
+**chatController.apxc**
 
-`
 public class chatController {
 	@AuraEnabled
     public static List<Post__C> getPosts(){
@@ -139,8 +132,6 @@ public class chatController {
     }
     
 }
-
-`
 
 As you can see, it's a very simple version of what's in the blog post. The websockets come into play in the Lightning Web Component, which 
 can be found here:
