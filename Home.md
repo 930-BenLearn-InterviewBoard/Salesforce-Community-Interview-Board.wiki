@@ -120,6 +120,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [ProfileComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ProfileComponent)
 
+[QuizAbstractDataService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAbstractDataService)
+
 ### EVENTS
 
 [AssociateName (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateName-(APPLICATION-EVENT))
