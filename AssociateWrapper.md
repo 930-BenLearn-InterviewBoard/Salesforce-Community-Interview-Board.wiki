@@ -1,6 +1,6 @@
 **AssociateWrapper**
 
-* Controller: AssociateController
+* Controller: [AssociateController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateController)
 
 * View:
 > * Input Search associates + button
