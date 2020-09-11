@@ -71,6 +71,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
 
+[QuizQuestionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizQuestionService)
+
 ### AURA COMPONENTS
 
 [AssociateInfo](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfo)
