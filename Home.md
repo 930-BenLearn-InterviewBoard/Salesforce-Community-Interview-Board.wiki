@@ -204,3 +204,4 @@ Welcome to the Interview-Board-Frontend wiki!
 
 
 ### FLOWS
+[LinkUsertoPlayers](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Link-User-to-Players)
