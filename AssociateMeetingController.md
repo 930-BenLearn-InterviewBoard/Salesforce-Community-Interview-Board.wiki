@@ -1,7 +1,7 @@
 **AssociateMeetingController.**
 
 Used in:
-
+[AssociateMeetings](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateMeetings)
 * Aura Components:
 > * UpcomingMeetings.
 > * MockInterviewFlowLaunchHost.
