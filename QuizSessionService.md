@@ -1,0 +1,30 @@
+# **QuizSessionService**
+
+This is an Apex class used for interacting with session data.
+
+## Used in
+
+### Apex Classes:
+> * [QuizAnswerService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerService)
+> * [QuizController]
+> * [QuizEditorController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizEditorController)
+> * [QuizPostInstallScripts]
+> * [QuizSessionHelper]
+> * [QuizSessionTriggerHelper]
+
+## Methods
+
+* **getQuizSession:** Executes a SOQL query getting current session information
+> * Returns Quiz_Session_c along with `Id`, `Phase`, and `Current Question` fields
+
+* **getCurrentQuestion:** Executes a SOQL query getting session's current question
+> * Input: Id sessionId
+> * Returns Quiz_Question_c
+
+* **getSessionQuestions:** Executes a SOQL query getting provided session's questions
+> * Input: Id sessionId
+> * Returns List<Quiz_Question_c>
+
+* **setSessionQuestions:** Deletes provided sessions current questions and replaces them with provided list of questions
+> * Input: Id sessionId, List<Id> questionIds
+> * Returns void
