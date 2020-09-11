@@ -15,7 +15,7 @@ Welcome to the Interview-Board-Frontend wiki!
 [Google Calendar API setup for Video Conferencing](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Google-Calendar-API-setup-for-Video-Conferencing)
 
  [Quiz App Setup](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Quiz-App-Setup) 
-### APEX CONTROLLERS
+### APEX CLASSES
 
 [AssignStacksPageController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssignStacksPageController)
 
@@ -74,6 +74,8 @@ Welcome to the Interview-Board-Frontend wiki!
 [QuizQuestionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizQuestionService)
 
 [QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService)
+
+[UserStackTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/UserStackTriggerHelper)
 
 ### AURA COMPONENTS
 
