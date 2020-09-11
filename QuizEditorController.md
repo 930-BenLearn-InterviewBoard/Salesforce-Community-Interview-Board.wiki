@@ -9,7 +9,7 @@ This is an Apex class used for querying for a list of Quiz Questions and saving 
 
 ## Methods
 
-* **getAllQuestions:** Calls out to the `getQuestions` method in the [QuizQuestionService] Apex class, providing it with a `Stack` choice made by the User in the LWC.
+* **getAllQuestions:** Calls out to the `getQuestions` method in the [QuizQuestionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizQuestionService) Apex class, providing it with a `Stack` choice made by the User in the LWC.
 > * Input: String stack
 > * Returns List<QuizQuestions>
 
