@@ -1,6 +1,6 @@
 ## **AssociateInfo**
 
-### Controller: AssociateInfoController
+### Controller: [AssociateInfoController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssociateInfoController)
 
 ### View: 
 > * RecordForm For Contact Object
