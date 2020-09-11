@@ -2,7 +2,7 @@
 
 Used in:
 
-* Converting a quiz question object into the QuizQuestion Class
+* Converting a quiz question object into the QuizQuestion Class that can be used in Aura components.
 
 Methods:
 
