@@ -17,6 +17,8 @@ Welcome to the Interview-Board-Frontend wiki!
  [Quiz App Setup](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Quiz-App-Setup) 
 ### APEX CONTROLLERS
 
+[AssignStacksPageController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssignStacksPageController)
+
 [AssociateController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateController)
 
 [AssociateInfoController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/AssociateInfoController)
