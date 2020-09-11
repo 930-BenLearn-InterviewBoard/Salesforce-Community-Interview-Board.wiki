@@ -1,6 +1,7 @@
 **AssociateWrapper**
 
-* Controller: AssignStacksPageController
+* Controller: [AssignStacksPageController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/AssignStacksPageController)
+
 
 * View:
 > * Input Search (associates and stacks) + select buttons
