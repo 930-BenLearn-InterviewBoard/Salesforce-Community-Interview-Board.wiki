@@ -1,6 +1,6 @@
-## **techDisplay**
+## **primaryTechButton**
 
-### Controller: techDisplayController
+### Controller: primaryTechButtonController
 
 ### View: 
 > * Button with label as name of primary tech passed into component
