@@ -77,8 +77,6 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [QuizSession](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSession)
 
-[QuizSessionHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionHelper)
-
 [QuizQuestionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizQuestionService)
 
 [QuizSessionService](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionService)
@@ -168,6 +166,8 @@ Welcome to the Interview-Board-Frontend wiki!
 [QuizAnswerTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTriggerHelper)
 
 [QuizSessionTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTriggerHelper)
+
+[QuizSessionHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizSessionHelper)
 
 [Utilities](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/Utilities)
 
