@@ -216,6 +216,7 @@ Welcome to the Interview-Board-Frontend wiki!
 [UserStackTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/UserStackTrigger)
 
 ### LIGHTNING WEB COMPONENTS
+[Quiz Agenda](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/Quiz-Agenda)
 
 [questionPicker](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/questionPicker)
 
