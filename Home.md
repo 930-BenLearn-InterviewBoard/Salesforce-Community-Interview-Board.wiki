@@ -205,6 +205,10 @@ UpdateMockPanelList
 
 [BatchListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchListControllerTest)
 
+ComparePanelAnswersControllerMock
+
+ComparePanelAnswersTest
+
 [CreateMeetingApexContTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexContTest)
 
 [CreateMockInterviewControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewControllerTest)
@@ -221,11 +225,19 @@ UpdateMockPanelList
 
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
 
+PanelQuestionControllerTest
+
 [QuestionCreationTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationTest)
+
+ResponseControllerTest
 
 [VCCallendarControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/VCCallendarControllerTest)
 
 ### TRIGGERS
+
+QuestionResponseRatingTrigger
+
+QuestionResponseTrigger
 
 [QuizAnswerTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTrigger)
 
