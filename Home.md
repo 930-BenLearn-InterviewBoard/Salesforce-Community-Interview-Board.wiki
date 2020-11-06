@@ -35,6 +35,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMockInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewController)
 
+ComparePanelAnswersController
+
 [completedInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/completedInterviewController)
 
 [FullCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FullCalendarController)
@@ -51,9 +53,13 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
 
+PanelQuestionController
+
 [QuestionCreationController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationController)
 
 [QuestionPoolApexController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionPoolApexController)
+
+ResponseController
 
 [SessionController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/SessionController)
 
@@ -111,6 +117,10 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMeeting](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeeting)
 
+CreateMockPanel
+
+ComparePanelAnswers
+
 [FullCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/fullCalendar-Component)
 
 [FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
@@ -135,9 +145,15 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
 
+PanelQuestionCreation
+
 [QuestionCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreation)
 
 [QuestionCreationHarness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationHarness)
+
+ResponseApp
+
+ResponseComponent
 
 [ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
 
@@ -160,6 +176,8 @@ Welcome to the Interview-Board-Frontend wiki!
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
 
 [throwMeeting (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/throwMeeting-(Component-Event))
+
+UpdateMockPanelList
 
 ### HELPER CLASSES
 
