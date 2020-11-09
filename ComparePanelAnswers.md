@@ -7,5 +7,6 @@ Attributes:
 > * name="userAnswer" type="String"
 > * name="similarityScore" type="String"
 > * name="communityBestAnswer" type="String"
+
 Actions:
 > * handleCompareEvent: Calls textSimilarity Apex Controller to return similarity score
