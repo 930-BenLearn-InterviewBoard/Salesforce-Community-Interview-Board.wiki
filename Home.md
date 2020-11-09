@@ -211,7 +211,7 @@ ResponseComponent
 
 [BatchListControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/BatchListControllerTest)
 
-ComparePanelAnswersControllerMock
+[ComparePanelAnswersControllerMock](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ComparePanelAnswersControllerMock)
 
 ComparePanelAnswersTest
 
