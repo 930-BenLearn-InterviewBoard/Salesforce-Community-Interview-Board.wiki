@@ -173,6 +173,8 @@ ResponseComponent
 
 [EmptyComponentEvent (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/EmptyComponentEvent-(COMPONENT-Event))
 
+[finishPanelEvent (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/finishPanelEvent)
+
 [FlowClose (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowClose-(Event))
 
 [FlowLaunch (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowLaunch-(Event))
