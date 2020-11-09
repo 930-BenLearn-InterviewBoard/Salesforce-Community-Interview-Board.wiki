@@ -11,4 +11,3 @@
 > * nextQuestion: increments the value of the index attribute to go to the next question stored in the list.
 > * finishButton: Button the to rest the panel and returns the view to the CreatMockPanel component.
 > * handleFinishEvent: handles the finish event and returns view state to CreateMockPanel component.
-> * fireCompareEvent: Fires the event for comparing the user input for response to the best response.
