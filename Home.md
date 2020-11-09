@@ -213,7 +213,7 @@ ResponseComponent
 
 [ComparePanelAnswersControllerMock](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ComparePanelAnswersControllerMock)
 
-ComparePanelAnswersTest
+[ComparePanelAnswersTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ComparePanelAnswersTest)
 
 [CreateMeetingApexContTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeetingApexContTest)
 
