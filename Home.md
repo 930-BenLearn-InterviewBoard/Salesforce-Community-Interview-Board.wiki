@@ -147,6 +147,8 @@ ComparePanelAnswers
 
 PanelQuestionCreation
 
+[PrepareTabComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/PrepareTabComponent)
+
 [QuestionCreation](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreation)
 
 [QuestionCreationHarness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationHarness)
