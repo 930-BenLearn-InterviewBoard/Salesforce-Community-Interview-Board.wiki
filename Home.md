@@ -145,6 +145,8 @@ ComparePanelAnswers
 
 [MockInterviewQuestionPool](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPool)
 
+[MockPanelLauncher](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/MockPanelLauncher)
+
 PanelQuestionCreation
 
 [PrepareTabComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/PrepareTabComponent)
