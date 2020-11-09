@@ -179,7 +179,7 @@ ResponseComponent
 
 [throwMeeting (Component Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/throwMeeting-(Component-Event))
 
-UpdateMockPanelList
+[UpdateMockPanelList (Application Event)](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/UpdateMockPanelList)
 
 ### HELPER CLASSES
 
