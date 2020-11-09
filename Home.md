@@ -117,7 +117,7 @@ ResponseController
 
 [CreateMeeting](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMeeting)
 
-CreateMockPanel(https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockPanel)
+[CreateMockPanel](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockPanel)
 
 ComparePanelAnswers
 
