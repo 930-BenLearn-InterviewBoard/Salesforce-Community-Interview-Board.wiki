@@ -35,7 +35,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [CreateMockInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockInterviewController)
 
-ComparePanelAnswersController
+[ComparePanelAnswersController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ComparePanelAnswersController)
 
 [completedInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/completedInterviewController)
 
