@@ -119,7 +119,7 @@ ResponseController
 
 [CreateMockPanel](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/CreateMockPanel)
 
-ComparePanelAnswers
+[ComparePanelAnswers](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ComparePanelAnswers)
 
 [FullCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/fullCalendar-Component)
 
