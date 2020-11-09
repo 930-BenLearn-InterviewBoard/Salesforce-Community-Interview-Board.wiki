@@ -2,6 +2,16 @@
 
 ### Controller: CreateMockInterviewController
 
+### Attribute
+> * List: LeftSideTypes : Contain List of Topics from selected Categories.
+> * List: AllStacks : Contain List of Categories.
+> * List: default : Contain List of Topics selected by user.
+> * List: display : Contain List of Map that used to display Name, Selected Number, and Max Number.
+> * Map: RightSideTypes : Contain Map of <String, Integer> where String is topic and Number is selected number.
+> * Map: TypeMap : Contain Categories and all Topics under each Category.
+> * String: ActiveStack : Contain the selected Category.
+> * Boolean: viewState : Render or hide component.
+
 ### View:
 > * Mock Panel setting for selecting topics and number of questions for each topic.
 
