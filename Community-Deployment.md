@@ -8,6 +8,7 @@ This page works under the assumption that you are deploying to your org via XML 
    * The template must be "build your own"
    * Do not set up a url extension ie the url should just be the base url for the domain that you made
 * Activate the community
+* Enable DevHub and packaging to avoid Packaging2PackageVersion error when deploying
 * In your project files ,change the value between the < siteAdmin > and < siteGuestRecordDefaultOwner > tags with your org username in **\sites\InterviewForce.site-meta.xml
 * Run sfdx force:source:deploy --manifest manifest/package.xml -u whateverYourUserNameIs from terminal. If you encounter errors on specific fields or objects, locate and delete the referenced items and then try again with the sfdx command.
 * Give yourself a role in the org. Any role will do
