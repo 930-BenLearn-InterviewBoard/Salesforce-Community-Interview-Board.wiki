@@ -1,6 +1,6 @@
 # **PrepareTabComponent**
 
-### View:
+## View:
 > * Parent component with a switch button for displaying Mock Interview or Mock Panel.
 
 ## Overview
