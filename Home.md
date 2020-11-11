@@ -245,7 +245,7 @@ PanelQuestionControllerTest
 
 [QuestionCreationTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationTest)
 
-ResponseControllerTest
+[ResponseControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ResponseControllerTest)
 
 [VCCallendarControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/VCCallendarControllerTest)
 
