@@ -55,7 +55,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPoolController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolController)
 
-PanelQuestionController
+[PanelQuestionController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/PanelQuestionController)
 
 [QuestionCreationController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationController)
 
