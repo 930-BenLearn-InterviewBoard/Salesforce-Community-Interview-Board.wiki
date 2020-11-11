@@ -39,6 +39,8 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [completedInterviewController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/completedInterviewController)
 
+[ForumsPageApexController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ForumsPageApexController)
+
 [FullCalendarController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FullCalendarController)
 
 [GoogleCallout](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/GoogleCallout)
