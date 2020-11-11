@@ -1,0 +1,1 @@
+Harness App for the ResponseComponent, not used.
