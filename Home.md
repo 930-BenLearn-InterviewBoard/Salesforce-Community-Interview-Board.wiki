@@ -151,7 +151,7 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockPanelLauncher](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/MockPanelLauncher)
 
-PanelQuestionCreation
+[PanelQuestionCreation](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/PanelQuestionCreation)
 
 [PrepareTabComponent](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/PrepareTabComponent)
 
