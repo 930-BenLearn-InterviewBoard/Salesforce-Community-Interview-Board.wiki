@@ -157,7 +157,7 @@ PanelQuestionCreation
 
 ResponseApp
 
-ResponseComponent
+[ResponseComponent](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ResponseComponent)
 
 [ScheduleSync](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/ScheduleSync)
 
