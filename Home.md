@@ -121,6 +121,8 @@ PanelQuestionController
 
 [ComparePanelAnswers](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ComparePanelAnswers)
 
+[ForumsPage](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ForumsPage)
+
 [FullCalendar](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/fullCalendar-Component)
 
 [FlowHost](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/FlowHost)
