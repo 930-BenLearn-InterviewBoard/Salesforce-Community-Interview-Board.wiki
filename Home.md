@@ -59,7 +59,7 @@ PanelQuestionController
 
 [QuestionPoolApexController](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionPoolApexController)
 
-ResponseController
+[ResponseController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ResponseController)
 
 [SessionController](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/SessionController)
 
