@@ -159,7 +159,7 @@ PanelQuestionCreation
 
 [QuestionCreationHarness](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationHarness)
 
-ResponseApp
+[ResponseApp](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ResponseApp)
 
 [ResponseComponent](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ResponseComponent)
 
