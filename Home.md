@@ -241,7 +241,7 @@ ResponseControllerTest
 
 ### TRIGGERS
 
-QuestionResponseRatingTrigger
+[QuestionResponseRatingTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuestionResponseRatingTrigger)
 
 [QuestionResponseTrigger](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuestionResponseTrigger)
 
