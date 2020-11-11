@@ -1,6 +1,7 @@
 Used In:
 * Aura Component:
 > * ResponseComponent
+
 Methods:
 * getQuestion: Fetches input question
 > * Input: String questionId
