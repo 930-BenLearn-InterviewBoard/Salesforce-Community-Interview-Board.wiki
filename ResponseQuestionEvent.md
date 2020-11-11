@@ -1,0 +1,1 @@
+* This is an application event used to pass the question ID from the ForumsPage to the ResponseComponent.
