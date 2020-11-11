@@ -187,6 +187,10 @@ ResponseApp
 
 ### HELPER CLASSES
 
+QuestionResponseRatingTriggerHandler
+
+[QuestionResponseTriggerHandler](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuestionResponseTriggerHandler)
+
 [QuizAnswerTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTriggerHelper)
 
 [QuizSessionTriggerHelper](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuizAnswerTriggerHelper)
