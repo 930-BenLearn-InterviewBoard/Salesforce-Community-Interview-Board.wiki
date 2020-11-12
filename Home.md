@@ -243,9 +243,11 @@ Welcome to the Interview-Board-Frontend wiki!
 
 [MockInterviewQuestionPoolControllerTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/MockInterviewQuestionPoolControllerTest)
 
-PanelQuestionControllerTest
+[PanelQuestionControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/PanelQuestionControllerTest)
 
 [QuestionCreationTest](https://github.com/revaturelabs/Interview-Board-Frontend/wiki/QuestionCreationTest)
+
+[QuestionPoolApexControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/QuestionPoolApexControllerTest)
 
 [ResponseControllerTest](https://github.com/revaturelabs/Salesforce-Community-Interview-Board/wiki/ResponseControllerTest)
 
