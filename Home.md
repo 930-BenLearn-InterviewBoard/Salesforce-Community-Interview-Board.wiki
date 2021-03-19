@@ -1,6 +1,7 @@
 # Overview
 
-![ERD for the org](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/blob/master/Interview-Board-Frontend-ERD.png)
+##[Org ERD](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/ERD)
+
 ## [Code Style Guidelines](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Style-Guide-Documentation)
 
 ## [Theme specification](https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing)
