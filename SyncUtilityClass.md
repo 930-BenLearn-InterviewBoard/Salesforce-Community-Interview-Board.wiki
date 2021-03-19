@@ -13,4 +13,3 @@ no public attributes
   Accesses different endpoint to the caliber API. called by updateDatabase. Potentially should be made private.
 ## public List<Integer> updateDatabase()
   Pulls data from the API endpoint to retrieve Associates(contacts) and Batches(accounts). Does an insert for new records, does not update any existing records that match data from the API.
-## 
