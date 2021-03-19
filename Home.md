@@ -2,7 +2,7 @@
 This page is a table of contents for the wiki.
 ## [Caliber API](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Caliber-API)
 ## [Classes](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Apex-Classes)
-## [Org ERD](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/ERD)
+## [Objects & ERD](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/ERD)
 ## [Theme specification](https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing)
 
 # How to do wiki documentation:
