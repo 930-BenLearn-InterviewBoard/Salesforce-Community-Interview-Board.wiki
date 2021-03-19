@@ -30,6 +30,7 @@ Creates `cnt` random **BATCH** Account records, inserts them into the database, 
 * Creates junction objects to connect `bat` batch Accounts to `cli` client accounts. All clients will have at least one batch.
 
 ## public static List<List<sObject>> meeting()
-* Creates some meetings BUT returns a list of lists of sObjects: [new Meeting__c list, existing Batch_Client__c junctions, existing Intervention 1-on-1's Meeting__c, existing Batch Interventions Meeting__c, existing Interview 1-on-1's Meeting__c, existing Batch Interviews Meeting__c]
+* Creates and inserts some meetings BUT returns a list of lists of sObjects: [new Meeting__c list, existing Batch_Client__c junctions, existing Intervention 1-on-1's Meeting__c, existing Batch Interventions Meeting__c, existing Interview 1-on-1's Meeting__c, existing Batch Interviews Meeting__c]
 
-## public static
+## public static void participants()
+Creates and inserts Meeting_Participant__c junction objects, and updates Meeting__c with (client) Account.
