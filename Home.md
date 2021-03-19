@@ -2,6 +2,8 @@
 
 
 # How to do documentation:
+This wiki is edited and written in Markdown. Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents.
+
 Using markdown: [markdown getting started](https://www.markdownguide.org/getting-started/)
 
 Note that the github web UI has buttons to help you too.
