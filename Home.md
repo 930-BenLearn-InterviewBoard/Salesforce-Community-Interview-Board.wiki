@@ -1,15 +1,10 @@
 # Overview
 
-## [Org ERD](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/ERD)
-
-## [Code Style Guidelines](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Style-Guide-Documentation)
-
-## [Theme specification](https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing)
-
 ## [Caliber API](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Caliber-API)
-
-## Classes
-[SyncUtilityClass](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/SyncUtilityClass)
+## [Classes](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Apex-Classes)
+## [Code Style Guidelines](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Style-Guide-Documentation)
+## [Org ERD](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/ERD)
+## [Theme specification](https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing)
 
 # How to do documentation:
 This wiki is edited and written in Markdown. Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents.
