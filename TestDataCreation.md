@@ -1,4 +1,4 @@
-# TestDataCreation
+# Class purpose
 _Note: was commented out of package.xml??_
 
 ***
