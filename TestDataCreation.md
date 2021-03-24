@@ -2,6 +2,7 @@
 Note: was commented out of package.xml??
 
 # Attributes/Fields
+* no public fields
 
 # Methods
 ## public static void reset()
