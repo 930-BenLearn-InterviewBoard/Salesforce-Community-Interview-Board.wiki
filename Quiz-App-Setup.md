@@ -30,22 +30,11 @@ The player app is a mobile app built with Lightning Web Components Open Source. 
 ## Host App Configuration
 1. In your salesforce org, go to **Setup** > **Remote Site Settings** and add a new site named Quiz_Player_App with the player app URL.
 
-2. Go to **Setup** > **CSP Trusted Sites** and add a new trusted site with the following fields:
+2. Generate a minified URL for the Heroku player app using a [URL Shortener](https://bit.do/).
 
-| Field | Value |
-| --- | --- |
-| Trusted Site Name | Quiz_App_QR_Code_Generator |
-| Trusted Site URL | https://<i></i>chart.googleapis.com |
-| Active | Checked | 
-| Allow site for img-src | Checked |
-| Allow site for media-src | Checked |
-| Allow site for style-src | Checked |
+3. Go to **Setup** > ** Custom Metadata Types** and click **Manage Records** next to **Quiz Settings**.
 
-3. Generate a minified URL for the Heroku player app using a [URL Shortener](https://bit.do/).
-
-4. Go to **Setup** > ** Custom Metadata Types** and click **Manage Records** next to **Quiz Settings**.
-
-5. Click **New** and add a record with these values: 
+4. Click **New** and add a record with these values: 
 
 | Field | Description |
 | --- | --- |
