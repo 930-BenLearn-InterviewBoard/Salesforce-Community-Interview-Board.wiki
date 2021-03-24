@@ -5,9 +5,9 @@ Note: was commented out of package.xml??
 * no public fields
 
 # Methods
-## public static void reset()
+## `public static void reset()`
 Seems to clear out the data (see list in clear) from the org and then puts new information for those objects back in.
-## public static void clear()
+## `public static void clear()`
 Removes all data in the org from these objects: 
 * Interview_Question__c
 * Meeting_Participant__c
