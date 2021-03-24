@@ -28,3 +28,6 @@ Supposed to be assigned to a user
 ## User Stack (NEED DB OBJ NAME)
 Junction object between stacks and users
 ** Problem with assigning stacks to user (need to create stack objects)
+
+# Quizzes
+Please fill in.
