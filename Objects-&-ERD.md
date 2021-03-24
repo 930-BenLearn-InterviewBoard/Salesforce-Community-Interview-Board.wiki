@@ -30,4 +30,8 @@ Junction object between stacks and users
 ** Problem with assigning stacks to user (need to create stack objects)
 
 # Quizzes
-Please fill in.
+Quiz Player: Holds details for players in the current Quiz Session. <br />
+Quiz Question: Can be added as a new record, or can be imported via Data Import Wizard. Holds 4 quiz answer fields and a correct answer field. <br />
+Quiz Answer: Junction Object to store the Quiz Player's answer to a Quiz Question.  Contains a score field that is used to calculate the Player's total score. <br />
+Quiz Session: Can only have 1 active quiz session in the org. Stores the current phase the quiz is in (e.g. registration, Question, GameResults, etc.) and the current question that the quiz is on. <br />
+Quiz Session Question: Junction object to keep track of quiz questions added to the quiz session.
