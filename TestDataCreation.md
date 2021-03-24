@@ -34,7 +34,7 @@ Creates `cnt` random UAT **BATCH** Account records, inserts them into the databa
 * Creates UAT junction objects to connect `bat` batch Accounts to `cli` client accounts. All clients will have at least one batch.
 
 ## `public static List<List<sObject>> meeting()`
-* Creates and inserts some UAT meetings BUT returns a list of lists of sObjects: [new Meeting__c list, existing Batch_Client__c junctions, existing Intervention 1-on-1's Meeting__c, existing Batch Interventions Meeting__c, existing Interview 1-on-1's Meeting__c, existing Batch Interviews Meeting__c]
+* Creates and inserts some UAT meetings of 4 different record types, and returns a list with 2 lists in it: new Meeting__c list as index 0, and existing Batch_Client__c junctions as index 1. record types: [Intervention 1-on-1's, Batch Interventions, Interview 1-on-1's, Batch Interviews]
 
 ## `public static void participants()`
 Creates and inserts UAT Meeting_Participant__c junction objects, and updates each Meeting__c with the UAT (client) Account.
