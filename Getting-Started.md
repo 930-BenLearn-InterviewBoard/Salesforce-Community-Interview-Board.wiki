@@ -9,3 +9,4 @@
 # Working on the project: tips
 
 * Don't push InterviewForce.network-meta.xml.
+* [Code Style Guidelines](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Style-Guide-Documentation)
