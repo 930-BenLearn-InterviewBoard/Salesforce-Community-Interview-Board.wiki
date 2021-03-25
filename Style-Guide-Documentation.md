@@ -30,3 +30,6 @@ Specifically for _**NEW**_ aura components:
 
 For _**OLD**_ aura components:
 * Use the wiki to say the attributes/methods visible, and what the component surfaces and shows to others. Note in the wiki if you have made an auradoc file for it.
+
+## General notes
+* Use appropriate access modifiers: if you aren't sure, use private. (if you use public, you have to do more documentation and you don't want to do that, do you?)
