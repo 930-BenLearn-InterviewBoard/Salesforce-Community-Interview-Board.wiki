@@ -10,3 +10,4 @@
 
 * Don't push InterviewForce.network-meta.xml (InterviewBoard.network-meta.xml)
 * [[Code Style Guidelines|Style-Guide-Documentation]]
+* Use folders to your advantage!
