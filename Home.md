@@ -1,4 +1,5 @@
 # [[Getting started with the project|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Getting-Started]]
+[[Creating-Folders-for-Packages]]
 # [[Code Style Guidelines|Style-Guide-Documentation]]
 # Project Overview
 See the sidebar for a table of contents (somewhat duplicated here). You can use the pages accordion to view pages from older wikis.
