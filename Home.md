@@ -4,7 +4,7 @@ This page is a table of contents for the wiki.
 
 ## [[Caliber API|Caliber-API]]
 ## [[Classes|Apex-Classes]]
-## [[Objects & ERD|Objects-&-ERD]]
+## [[Objects & ERD]]
 ## [[Theme specification|https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing]]
 ## [[Workflows]]
 ## [[TODO]] items (nitty grittys, not feature stuff)
