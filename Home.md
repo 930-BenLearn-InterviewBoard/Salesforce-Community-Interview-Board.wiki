@@ -9,7 +9,7 @@ See the sidebar for a table of contents (somewhat duplicated here). You can use 
 ## [[Theme specification|https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing]]
 ## [[Workflows]]
 ## [[TODO]] items (nitty grittys, not feature stuff)
-[[Combine the old wiki|Combine-old-Wiki]]
+## [[Retrospectives]]
 
 # How to do wiki documentation:
 This wiki is edited and written in Markdown. Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents.
