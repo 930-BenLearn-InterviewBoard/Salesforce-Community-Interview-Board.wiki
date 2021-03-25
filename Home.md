@@ -1,13 +1,14 @@
 # [Getting started with the project](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Getting-Started)
 # Project Overview
 This page is a table of contents for the wiki.
-## [Caliber API](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Caliber-API)
-## [Classes](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Apex-Classes)
-## [Objects & ERD](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Objects-&-ERD)
-## [Theme specification](https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing)
-## [Workflows](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Workflows)
+
+## [[Caliber API|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Caliber-API]]
+## [[Classes|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Apex-Classes]]
+## [[Objects & ERD|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Objects-&-ERD]]
+## [[Theme specification|https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing]]
+## [[Workflows|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Workflows]]
 ## Todo:
-[Consideration to be deleted](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Consideration-to-be-deleted)
+[[Consideration to be deleted|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Consideration-to-be-deleted]]
 
 [[Combine the old wiki|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Combine-old-Wiki]]
 
