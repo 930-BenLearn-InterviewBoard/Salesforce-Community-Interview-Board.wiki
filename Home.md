@@ -2,11 +2,11 @@
 # Project Overview
 This page is a table of contents for the wiki.
 
-## [[Caliber API|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Caliber-API]]
-## [[Classes|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Apex-Classes]]
-## [[Objects & ERD|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Objects-&-ERD]]
+## [[Caliber API|Caliber-API]]
+## [[Classes|Apex-Classes]]
+## [[Objects & ERD|Objects-&-ERD]]
 ## [[Theme specification|https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing]]
-## [[Workflows|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Workflows]]
+## [[Workflows]]
 ## [[TODO]] items (nitty grittys, not feature stuff)
 [[Combine the old wiki|Combine-old-Wiki]]
 
@@ -17,4 +17,4 @@ Using markdown: [[markdown getting started|https://www.markdownguide.org/getting
 
 Note that the github web UI has buttons to help you too.
 
-In addition, here are the [[Code Style Guidelines|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Style-Guide-Documentation]].
+In addition, here are the [[Code Style Guidelines|Style-Guide-Documentation]].
