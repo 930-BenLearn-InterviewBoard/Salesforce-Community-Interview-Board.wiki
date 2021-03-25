@@ -13,5 +13,5 @@ _This section is for maybe things we could do, but the client hasn't asked for t
 ## Refactorizations
 _This section is for larger projects we could do that would reduce technical debt, but they aren't related to any features or user stories. As usual, add a description._
 
-## Deletions
+## [[Deletions]]
 _This section is for things that maybe don't need to exist, and deleting them would simplify. Put them here for now, because although git will track the changes for deletion, confirm with your project lead and also since they aren't hurting anyone by simply existing._
