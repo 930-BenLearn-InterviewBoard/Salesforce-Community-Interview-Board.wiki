@@ -2,6 +2,8 @@
 
 **Make sure that you mention at least a single sentence talking about the state/reason for deletion.**
 
+**Note that you shouldn't actually delete anything here yet, just having a list of artifacts is useful to understanding what is important and what is detritus.**
+
 ### Classes
 
 ### Objects
