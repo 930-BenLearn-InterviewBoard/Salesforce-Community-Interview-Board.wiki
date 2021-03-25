@@ -1,1 +1,0 @@
-![project ERD](https://github.com/revaturelabs/Interview-Board-Frontend/blob/2007-Testing/Interview-Board-Frontend-ERD.png)
