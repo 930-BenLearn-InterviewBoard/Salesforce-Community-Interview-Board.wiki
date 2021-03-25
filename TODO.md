@@ -1,7 +1,7 @@
 # About this page
 _This page is for nitty gritty, non-feature-related/non-user-story details about things that need to be done in the org._
 
-** Make sure that you mention at least a single sentence talking about the state/reason, or link an entire page if necessary. If you have time, check with the project lead to see if you can use that time on these projects. **
+**Make sure that you mention at least a single sentence talking about the state/reason, or link an entire page if necessary. If you have time, check with the project lead to see if you can use that time on these projects.**
 
 ## Bugs
 **Please use the issues feature in Github.**
