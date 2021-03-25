@@ -1,0 +1,1 @@
+It would be nice to not re-invent the wheel. If we could combine the old wiki with this one (maybe in a more useful way? that would be nice.
