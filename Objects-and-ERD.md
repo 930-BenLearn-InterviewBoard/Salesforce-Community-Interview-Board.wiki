@@ -22,12 +22,14 @@ Holds questions for interviews/panels.
 
 Created manually in QuestionCreationController.
 
-## Stacks (NEED DB OBJ NAME)
-Supposed to be assigned to a user
+## `Stack__c`
+This represents a piece of knowledge (EG Javascript, C#, etc), and it is supposed to be assigned to a user. 
 
-## User Stack (NEED DB OBJ NAME)
-Junction object between stacks and users
-** Problem with assigning stacks to user (need to create stack objects)
+## `User_Stack__c`
+Junction object between stacks and users.
+
+## `Primary_Tech__c` `Sub_Tech__c` `Stack_Tech__c`
+Recommend that these 3 objects be slated for removal. Primary/Sub techs should just reference Stack__c objects instead. Any references to stack/tech picklists should be redirected to Stack__c object lookups. If this functionality of dependency is required between techs & stacks, we recommend having a self relationship (potentially via a junction object) between stacks.
 
 # Quizzes
 Quiz Player: Holds details for players in the current Quiz Session. <br />
