@@ -1,6 +1,7 @@
 # [[Getting started with the project|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Getting-Started]]
+# [[Code Style Guidelines|Style-Guide-Documentation]]
 # Project Overview
-This page is a table of contents for the wiki.
+See the sidebar for a table of contents (somewhat duplicated here). You can use the pages accordion to view pages from older wikis.
 
 ## [[Caliber API|Caliber-API]]
 ## [[Classes|Apex-Classes]]
@@ -13,8 +14,6 @@ This page is a table of contents for the wiki.
 # How to do wiki documentation:
 This wiki is edited and written in Markdown. Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents.
 
-Using markdown: [[markdown getting started|https://www.markdownguide.org/getting-started/]]
-
-Note that the github web UI has buttons to help you too.
-
-In addition, here are the [[Code Style Guidelines|Style-Guide-Documentation]].
+* Using markdown: [[markdown getting started|https://www.markdownguide.org/getting-started/]]
+* Note that the github web UI has buttons to help you too.
+* If you need a page that isn't linked, use the pages accordion, but also, consider linking where it should go! Alternatively, does the page need to exist? Consider deleting or updating it. More people documenting, more power!
