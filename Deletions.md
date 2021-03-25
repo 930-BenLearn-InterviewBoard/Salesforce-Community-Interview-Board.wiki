@@ -6,11 +6,13 @@
 
 **If you have time, check with the project lead to see if you can use that time on these refactoring projects.**
 
-### Classes
+# Classes
 
-### Objects
+# Objects
+## `Primary_Tech__c Sub_Tech__c Stack_Tech__c`
+Recommend that these 3 objects be slated for removal. Primary/Sub techs should just reference Stack__c objects instead. Any references to stack/tech picklists should be redirected to Stack__c object lookups. If this functionality of dependency is required between techs & stacks, we recommend having a self relationship (potentially via a junction object) between stacks.
 
-### Fields
+## Fields
 
-### Other
+## Other
 Workflows: 6 of the 5 workflows start "deactive." None of them matter (except for the MeetingCompleted Workflow)
