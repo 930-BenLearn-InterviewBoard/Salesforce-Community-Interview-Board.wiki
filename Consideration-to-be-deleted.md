@@ -4,6 +4,8 @@
 
 **Note that you shouldn't actually delete anything here yet, just having a list of artifacts is useful to understanding what is important and what is detritus.**
 
+**If you have time, check with the project lead to see if you can use that time on these refactoring projects.**
+
 ### Classes
 
 ### Objects
