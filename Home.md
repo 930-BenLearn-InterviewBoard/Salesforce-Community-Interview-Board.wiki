@@ -9,7 +9,7 @@ This page is a table of contents for the wiki.
 ## Todo:
 [Consideration to be deleted](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Consideration-to-be-deleted)
 
-[Combine the old wiki](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Combine-old-Wiki)
+[[Combine the old wiki|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Combine-old-Wiki]]
 
 # How to do wiki documentation:
 This wiki is edited and written in Markdown. Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents.
