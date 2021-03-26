@@ -1,7 +1,7 @@
 # Initializing the local project.
 1. Go to the directory where you want your project directory to be created.
 2. Use the SFDX: Create Project with Manifest command
-* An empty project is fine since all the code is on the GitHub repository
+   * An empty project is fine since all the code is on the GitHub repository
 3. In a terminal window, enter the repository folder and use the git init command to create the local repository
 4. Navigate to the GitHub repository and click the 'Code' button to copy the URL for the repo.
 5. Continue using terminal and use the git remote add origin and paste <paste URL from step 4>
@@ -12,18 +12,17 @@
 1. Clone repo down to local. (use the VS code button on the welcome screen)
 2. Create new playground, get login info
 3. Authorize the playground with VS code. (copy down the admin email!)
-4. Switch to 2009-dev branch. (already done if you followed the above!) \
-   NOTE: WHAT WE WANT: 5) DEPLOY. or 5) Install Unmanaged Package. 5) only-one-step-other-thing.
+4. Switch to 2009-dev branch. (already done if you followed the above!)
 5. Change email to your admin email for the playground in force-app/main/default/sites/InterviewForce......xml
-      * SiteGuest & SiteAdmin
+   * SiteGuest & SiteAdmin
 6. Save changes.
 7. In the playground, enable digital experiences/communities. (the domain name doesn't matter.)
 8. Create a new digital experience/site.
-      * Use the "Build Your Own" template. (NOT the "Build your own (LWR)")
-      * Make sure to put something in the URL!!
-      * The site name must NOT be "InterviewForce"
+   * Use the "Build Your Own" template. (NOT the "Build your own (LWR)")
+   * Make sure to put something in the URL!!
+   * The site name must NOT be "InterviewForce"
 9. Use the right-click menu to deploy source from manifest to the playground.    (DO NOT use sfdx force:source:push -f to push to the scratch org)
-      * Or you can use sfdx force:source:deploy -x .\manifest\package.xml
+   * Or you can use sfdx force:source:deploy -x .\manifest\package.xml
 
    Alternative steps:
    2&3) create scratch org
