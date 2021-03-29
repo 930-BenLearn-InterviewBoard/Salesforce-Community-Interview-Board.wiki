@@ -30,9 +30,10 @@
    2&3) create scratch org
       
 # Problems?
-   Deployment: may have to use SOAP instead:
+   Deployment: For an unknown reasons, some people have to use SOAP instead of rest API:
+   in VS code terminal, write:
    sfdx config:set restDeploy=false
 
-   8b: missed this step? Go into admin and add a site name.
+   Make sure you didn't miss step 5 or step 8 (Others have done this).
 
-   If you change metadata files you don't understand that you weren't supposed to, you may get wierd errors like Network is PicassoNetwork and is not ChatterPicassoNetwork.
+   If you change metadata files you don't understand that you weren't supposed to, you may get weird errors like Network is PicassoNetwork and is not ChatterPicassoNetwork.
