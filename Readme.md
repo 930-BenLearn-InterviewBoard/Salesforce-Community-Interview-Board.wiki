@@ -42,25 +42,34 @@ Once a mock interview is created, this tab will display questions from that inte
 On this tab, you can add an associate to the board. When a contact is selected, they're associated with a particular client and the date is set to today. It only displays associates for a rolling 7 days once they become selected. \
 This tab provides some fun and congratulation to the trainer for doing a great job and getting associates selected while also tracking who gets selected.
 
-## Quiz
+## Quiz (Internal App)
+This app is visible to associates, and this app is pretty similar to Kahoot. It allows you to answer questions and records your question answering speed.
+
 ### Home
+This is the registration page, pulls all the information for the game. This is the only page you'll see while playing. 
 Once you create a session, this page is populated. What you see changes based on the Phase field of the session. Only expects one Quiz Session record to exist. (On my org) there is currently an error: “Failed to validate Quiz app settings: No Quiz_Settings__mdt record found”. ????????????
 ### Quiz Answers
 Typical Object tab. Create new, import, or change owner. ??????
-This object represents a single answer and is associated with a certain player and a certain question.
+Doesn't seem to work?
 ### Quiz Players
-Typical Object tab. Create new, import, or change owner. ??????
+Saves the players that have registered for a certain session. You can create or import players, but you don't need to as they are created automatically.
 ### Quiz Questions
-Typical Object tab. Create new, import, or change owner. ??????
-The Quiz Question object has fields containing the text of four possible answers and a field that identifies the correct answer.The actual body of the question is contained in the Label field, but it doesn’t seem to be accessible from the record detail page or when you manually create a new record.
+Allows you to create questions for different tech stacks.
+* Typical Object tab. Create new, import, or change owner.
+* The Quiz Question object has fields containing the text of four possible answers and a field that identifies the correct answer. The actual body of the question is contained in the Label field, but it doesn’t seem to be accessible from the record detail page or when you manually create a new record.
 Once you navigate to a record page, there is a Question Creation wizard. You can use it to make quiz questions. This wizard *does* allow you to fill out the Label field.
+
 ### Quiz Sessions
-Typical Object tab. Create new, import, or change owner. ????????????
-Once you navigate to a record page, there’s a component where you can select a question stack and select & sort questions for this session.
+A session hosts a list of questions, and creates the QR code. Only one session at a time, and it is the container for the game.
+* Once you navigate to a quiz session record page, there’s a component where you can select a question stack and select & sort questions for this session.
+
 ### Agenda
 Search for sessions, then... ????????????
+Not sure what this tab is for.
+
 ### Interview Questions
 Typical Object tab. Create new or import. ??????
+Not sure what this tab is for.
 
 ## InterviewForce
 This is the community for external users (associates/trainees)
@@ -85,3 +94,6 @@ This tab allows you to see challenges???
 
 ### Forum
 This tab allows you to look at various questions by category, answer those questions, rate question answers, and view related questions.
+
+### Quiz
+This tab is pretty similar to Kahoot. After you register for quizzing, it lists the players you are quizzing with, and the leaderboard will display and rank you based on your points. The tab also allows you to answer questions and records your question answering speed.
