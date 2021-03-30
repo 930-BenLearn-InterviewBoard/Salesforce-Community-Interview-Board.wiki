@@ -38,6 +38,8 @@ This tab allows you to assign tech stacks to associates. You can assign multiple
 #### Mock Interview Launcher
 Once a mock interview is created, this tab will display questions from that interview and allow you to enter responses. Once all the questions are answered, and the user associated with the interview has an account, it will send an email to them.
 
+#### Congratulations Board
+
 ## Quiz
 ### Home
 Once you create a session, this page is populated. What you see changes based on the Phase field of the session. Only expects one Quiz Session record to exist. (On my org) there is currently an error: “Failed to validate Quiz app settings: No Quiz_Settings__mdt record found”. ????????????
@@ -68,7 +70,7 @@ This tab allows you to see their upcoming meetings and their upcoming mock inter
 This tab allows you to do mock panels in a specific skillset with specific subskills with a user-chosen number of questions. Once you create a mock panel, you can do questions and get scores on those questions.
 
 ### Review
-This tab would be for looking at previous mock interviews that have completed.
+This tab allows you to look at previous interviews that have completed. You can add questions to each interview. 
 
 ### Calendar
 Create time slots for mock interviews, and associates can click on time slots to request mock interviews. 
