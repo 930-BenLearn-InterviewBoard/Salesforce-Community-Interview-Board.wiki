@@ -1,39 +1,42 @@
 This is the general readme about functionality contained in the project.
 # Terminology
 ## Meetings
-Meetings are Interviews, Interventions, and Panels.
+Meetings are Interviews and Interventions.
+## Mock Panel
+These are just collections of questions designed for use with your peers.
 
 # Main functionality
 ## Interview Board Administration (Internal App)
 This is where administrators (trainers) go to perform administrative duties. It has two tabs.
+### Interview Questions Tab
+You can view the responses to a mock interview in the standard salesforce way in this tab.
 ### Administration Tab
 This tab contains more tabs in order to do administrative duties.
 
 
 #### Meetings
-In this tab, you can create meetings and assign them to associates. You can also look at all meetings assigned to an associate. You can assign a meeting to an entire batch, and you can now have meetings with specific time frames.
+In this tab, you can create mock interviews and assign them to associates. You can also look at all mock interviews assigned to an associate. You can assign a meeting to an entire batch, and you can now have meetings with specific time frames. 
 
 #### Associates
-In this tab, you can look at associate details, and upcoming and completed meetings for associates. 
+In this tab, you can create associates, search associates, and view meetings (upcoming and completed).
 
 #### Questions
-You can assign questions to different meetings, and view questions associated with certain meetings. You can also create questions.
+You can create questions in this tab.
 
 #### Interests
 ????
 
 #### Question Pool
-You can view all the questions, and then look at the responses to them. You can also delete questions here.
+In this tab, you can view all the questions, look at the responses, delete questions, add questions to meetings, and lock/unlock questions. 
 
 #### Sync
-This tab allows you to load mass data of various types into the org. You can load example meetings, associates, batches, questions, question responses quickly for UAT, or you can load data from the mock caliber API to simulate the production environment. You can change the API endpoint for Caliber in the SyncUtilityClass, (and probably add some credentials somehwere) and then it will load production data instead.
+This tab allows you to load mass data of various types into the org. You can load example meetings, associates, batches, questions, question responses quickly for UAT, or you can load data from the mock caliber API to simulate the production environment. You can change the API endpoint for Caliber in the SyncUtilityClass, (and probably add some credentials somewhere) and then it will load production data instead.
 
 #### Assign Stack
 This tab allows you to assign tech stacks to associates. You can assign multiple stacks to one associate, or a stack to an entire batch.
 
-### Interview Questions Tab
-????
-
+#### Mock Interview Launcher
+Once a mock interview is created, this tab will display questions from that interview and allow you to enter responses. Once all the questions are answered, and the user associated with the interview has an account, it will send an email to them.
 
 ## Quiz
 ### Home
@@ -62,13 +65,13 @@ This is the community for external users (associates/trainees)
 This tab allows you to see their upcoming meetings and their upcoming mock interviews.
 
 ### Prepare
-This tab allows you to do request mock interviews and mock panels in a specific skillset with specific subskills with a user-chosen number of questions. In addition, you can see the upcoming mock interviews/panels that you just created. ??????
+This tab allows you to do mock panels in a specific skillset with specific subskills with a user-chosen number of questions. Once you create a mock panel, you can do questions and get scores on those questions.
 
 ### Review
-This tab allows you to look at previous mock interviews that have completed. ??????
+This tab would be for looking at previous mock interviews that have completed.
 
 ### Calendar
-This tab allows you to specify time slots you have available for meetings you request. ??????
+Create time slots for mock interviews, and associates can click on time slots to request mock interviews. 
 
 ### Profile
 This tab allows you to see stacks, techs, and subtechs you've been assigned? ??????
@@ -77,4 +80,4 @@ This tab allows you to see stacks, techs, and subtechs you've been assigned? ???
 This tab allows you to see challenges???
 
 ### Forum
-This tab allows you to look at various questions and answers. ????????????
+This tab allows you to look at various questions by category, answer those questions, rate question answers, and view related questions.
