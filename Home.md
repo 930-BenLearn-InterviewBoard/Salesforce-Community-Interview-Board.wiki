@@ -10,7 +10,7 @@ See the sidebar for a table of contents (somewhat duplicated here). You can use 
 ## [[Objects and ERD]]
 ## [[Theme specification|https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing]]
 ## [[Workflows]]
-## [[TODO]] items (nitty grittys, not feature stuff)
+## [[TODO]]
 ## [[Retrospectives]]
 ## [M365](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/M365)
 
