@@ -1,4 +1,4 @@
-This is the
+This is the general readme about the functionality of the app.
 # Terminology
 ## Meetings
 Meetings are Interviews, Interventions, and Panels.
