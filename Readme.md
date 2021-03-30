@@ -1,3 +1,4 @@
+This is the
 # Terminology
 ## Meetings
 Meetings are Interviews, Interventions, and Panels.
@@ -45,6 +46,19 @@ Search for sessions, then...
 Typical Object tab. Create new or import.
 
 ## InterviewForce
-This is the community.
-### Items in community go here....
+This is the community for external users (associates/trainees)
+### Home
+This tab allows you to see their upcoming meetings and their upcoming mock interviews.
+### Prepare
+This tab allows you to do request mock interviews and mock panels in a specific skillset with specific subskills with a user-chosen number of questions. In addition, you can see the upcoming mock interviews/panels that you just created.
+### Review
+This tab allows you to look at previous mock interviews that have completed.
+### Calendar
+This tab allows you to specify time slots you have available for meetings you request. 
+### Profile
+This tab allows you to see stacks, techs, and subtechs you've been assigned?
+### Challenges
+This tab allows you to see challenges
+### Forum
+This tab allows you to look at various questions and answers.
 
