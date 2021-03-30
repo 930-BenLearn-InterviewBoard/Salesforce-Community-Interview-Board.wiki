@@ -7,6 +7,3 @@
 
 ## Congratulations Board
 [CongratulationsBoardController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardController-Class)
-
-## M365
-[M365CreateEvent](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/M365CreateEvent)
