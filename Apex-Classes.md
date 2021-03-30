@@ -6,4 +6,5 @@
 [SyncUtilityClass](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/SyncUtilityClass)
 
 ## Congratulations Board
-[CongratulationsBoardController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardController-Class)
+[CongratulationsBoardController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardController-Class) \
+[AssociateSelectionController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/AssociateSelectionController-Class)
