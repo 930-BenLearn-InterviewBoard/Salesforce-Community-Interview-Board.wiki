@@ -6,6 +6,11 @@
 
 **If you have time, check with the project lead to see if you can use that time on these refactoring projects.**
 
+# Apps
+It seems like the entire Panel Registration App can be slated for removal. There is nothing that it does that isn't done in the Interview Board App. Unless we want some people to access the two tabs in Panel Registration without being able to access any of the other tabs in Interview Board?
+
+Who though?
+
 # Classes
 
 # Objects
