@@ -1,4 +1,4 @@
-This is the
+This is the general readme about functionality contained in the project.
 # Terminology
 ## Meetings
 Meetings are Interviews, Interventions, and Panels.
@@ -9,21 +9,21 @@ This is where administrators (trainers) go to perform administrative duties. It 
 ### Administration Tab
 This tab contains more tabs in order to do administrative duties.
 #### Meetings
-In this tab, you can create meetings and assign them to associates. You can also look at all meetings assigned to an associate.
+In this tab, you can create meetings and assign them to associates. You can also look at all meetings assigned to an associate. You can assign a meeting to an entire batch, and you can now have meetings with specific time frames.
 #### Associates
 In this tab, you can look at associate details, and upcoming and completed meetings for associates. 
 #### Questions
-
+You can assign questions to different meetings, and view questions associated with certain meetings. You can also create questions.
 #### Interests
-
+????
 #### Question Pool
-
+You can view all the questions, and then look at the responses to them. You can also delete questions here.
 #### Sync
 This tab allows you to load mass data of various types into the org. You can load example meetings, associates, batches, questions, question responses quickly for UAT, or you can load data from the mock caliber API to simulate the production environment. You can change the API endpoint for Caliber in the SyncUtilityClass, (and probably add some credentials somehwere) and then it will load production data instead.
 #### Assign Stack
 This tab allows you to assign tech stacks to associates. You can assign multiple stacks to one associate, or a stack to an entire batch.
 #### Create Panel Question
-
+????
 ### Interview Questions Tab
 ## Quiz
 ### Home
