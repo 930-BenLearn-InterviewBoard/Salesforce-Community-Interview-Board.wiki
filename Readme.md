@@ -39,6 +39,8 @@ This tab allows you to assign tech stacks to associates. You can assign multiple
 Once a mock interview is created, this tab will display questions from that interview and allow you to enter responses. Once all the questions are answered, and the user associated with the interview has an account, it will send an email to them.
 
 #### Congratulations Board
+On this tab, you can add an associate to the board. When a contact is selected, they're associated with a particular client and the date is set to today. It only displays associates for a rolling 7 days once they become selected. \
+This tab provides some fun and congratulation to the trainer for doing a great job and getting associates selected while also tracking who gets selected.
 
 ## Quiz
 ### Home
