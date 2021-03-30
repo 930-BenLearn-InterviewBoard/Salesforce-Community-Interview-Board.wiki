@@ -1,13 +1,23 @@
 # The Congratulations Board (WIP)
 ## Overview
-Multiple things are required for the Congratulations Board to operate as intended. This is a general overview of them.
+This is a general overview of everything involved with the Congratulations board, with links to relevant documentation if it exists.
+The Congratulations Board is currently accessible via the Administration tab in the Interview Board Administration application. 
+It is currently the ninth tab within that section. (The tabs are defined in the InterviewForceComponent component.)
 
 ## Aura Components
-- CongratulationsBoard
-- AssociateSelection
 - CongratulationsBoardContainer
+    - This is the container for the CongratulationsBoard and AssociateSelection components. It also handles the AddToCongratsBoard event,
+      effectively refreshing the Board whenever a new Associate is added. 
+- AssociateSelection
+    - This component allows a user to add an Associate to the Congratulations Board. It contains two dropdown lists: one for
+      choosing an Associate and one for choosing the Client that selected them. It also includes an "Add Associate" button that uses
+      the selected Associate and Client to add someone to the Board. 
+- CongratulationsBoard
+    - This contains the data table used as the Congratulations Board, along with the congratsText and showConfettiCMP components.
 - showConfettiCMP
+    - This component controls the confetti. Uses the confetti.js static resource.
 - congratsText
+    - This component is used for the header of the table.
 
 ## Events
 - AddToCongratsBoard
@@ -16,9 +26,9 @@ Multiple things are required for the Congratulations Board to operate as intende
 - confetti.js
 
 ## Apex Classes
-- CongratulationsBoardController
+- [CongratulationsBoardController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardController-Class)
 - CongratulationsBoardcontrollerTest
-- AssociateSelectionController
+- [AssociateSelectionController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/AssociateSelectionController-Class)
 - AssociateSelectionControllerTest
 
 ## Processes
