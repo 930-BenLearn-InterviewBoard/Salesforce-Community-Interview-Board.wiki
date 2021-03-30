@@ -17,10 +17,11 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 - showConfettiCMP
     - This component controls the confetti. Uses the confetti.js static resource.
 - congratsText
-    - This component is used for the header of the table.
+    - This component is used for the header of the table. Uses the confetti.js static resource.
 
 ## Events
 - AddToCongratsBoard
+    - Custom event that fires whenever an Associate is successfully added.
 
 ## Static Resources
 - confetti.js
@@ -33,14 +34,15 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 
 ## Processes
 - Generate_date_when_selected
+    - When the Client field on the Contact object is filled, the Date Selected field is automatically populated with today's date. 
 
 ## Related Fields
-- Date_Selected__c
+- Date Selected (Date_Selected__c)
     - Date field on Contact object.
     - Holds the date the Associate was selected.
     - Automatically set to the current date when  
       the Client__c field is populated.
-- Client__c
+- Client (Client__c)
     - Lookup(Account) field on Contact object.
     - Represents the client an associate has been selected by.
     - Only takes Accounts of the Client record type.
