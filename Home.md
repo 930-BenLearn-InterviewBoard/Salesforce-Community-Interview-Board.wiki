@@ -1,18 +1,6 @@
-# [[Readme]]
-# [[Getting started with the project|https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/Getting-Started]]
-[[Creating-Folders-for-Packages]]
-# [[Code Style Guidelines|Style-Guide-Documentation]]
-# Project Overview
-See the sidebar for a table of contents (somewhat duplicated here). You can use the pages accordion to view pages from older wikis.
+Please see the sidebar for navigation of the wiki. To view a specific page directly or pages from the old wiki, you can use the pages accordion.
 
-## [[Caliber API|Caliber-API]]
-## [[Classes|Apex-Classes]]
-## [[Objects and ERD]]
-## [[Theme specification|https://docs.google.com/document/d/1JtIEld--FTtoXD8oNWrNewGXk-reial5MLLuybnecEo/edit?usp=sharing]]
-## [[Workflows]]
-## [[TODO]]
-## [[Retrospectives]]
-## [M365](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/M365)
+[[Creating-Folders-for-Packages]]
 
 # How to do wiki documentation:
 This wiki is edited and written in Markdown. Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents.
