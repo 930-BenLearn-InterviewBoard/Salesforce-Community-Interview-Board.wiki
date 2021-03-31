@@ -14,7 +14,7 @@
 2. Create new playground, get login info
 3. Authorize the playground with VS code. (copy down the admin email!)
 4. Switch to the <branch>. (already done if you followed the above!)
-5. Change email to your admin email for the playground in force-app/main/default/sites/InterviewForce......xml
+5. Change email to your admin email for the playground in interview-board-administration/main/default/sites/Interview_Board.site-meta.xml
    * SiteGuest & SiteAdmin
 6. Save changes.
 7. In the playground, enable digital experiences/communities. (the domain name doesn't matter.)
@@ -22,10 +22,11 @@
    * Use the "Build Your Own" template. (NOT the "Build your own (LWR)")
    * Make sure to put something in the URL!!
    * The site name must NOT be "InterviewBoard"
-9. Use the right-click menu to deploy source from manifest to the playground.    (DO NOT use sfdx force:source:push -f to push to the scratch org)
+9. Enable dev hub in the org (if not using a scratch org)
+10. Use the right-click menu to deploy source from manifest to the playground.    (DO NOT use sfdx force:source:push -f to push to the scratch org)
    * Or you can use sfdx force:source:deploy -x .\manifest\package.xml
-10. If deployed unsuccessfully, make sure you look at problems below.
-11. When you deployed successfully, go to "All Sites" in Setup, open the "Interview Force" Builder, and publish the page on the top right. (If you don't do this, the Interview Force App will not work).
+11. If deployed unsuccessfully, make sure you look at problems below.
+12. When you deployed successfully, go to "All Sites" in Setup, open the "Interview Force" Builder, and publish the page on the top right. (If you don't do this, the Interview Force App will not work).
 
    Alternative steps:
    2&3) create scratch org
