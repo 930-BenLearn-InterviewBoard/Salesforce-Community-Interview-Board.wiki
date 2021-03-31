@@ -12,7 +12,7 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
     - This component allows a user to add an Associate to the Congratulations Board. It contains two dropdown lists: one for
       choosing an Associate and one for choosing the Client that selected them. It also includes an "Add Associate" button that uses
       the selected Associate and Client to add someone to the Board. Fires the AddToCongratsBoard event.
-- CongratulationsBoard
+- [CongratulationsBoard](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoard-Component)
     - This contains the data table used as the Congratulations Board, along with the congratsText and showConfettiCMP components.
 - showConfettiCMP
     - This component controls the confetti. Uses the confetti.js static resource.
