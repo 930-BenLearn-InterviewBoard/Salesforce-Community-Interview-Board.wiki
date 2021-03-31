@@ -6,13 +6,14 @@
 4. Navigate to the GitHub repository and click the 'Code' button to copy the URL for the repo.
 5. Continue using terminal and use the git remote add origin and paste <paste URL from step 4>
 6. Use the git fetch origin command
-7. Use the git checkout 2009-dev command to move into the code base and watch your VScode download the branch.
+7. Use the git checkout <branch> command to move into the code base and watch your VScode download the branch.
+* The most up to date branch is packaging.
 
 # Deploying to an org
 1. Clone repo down to local. (use the VS code button on the welcome screen)
 2. Create new playground, get login info
 3. Authorize the playground with VS code. (copy down the admin email!)
-4. Switch to 2009-dev branch. (already done if you followed the above!)
+4. Switch to the <branch>. (already done if you followed the above!)
 5. Change email to your admin email for the playground in force-app/main/default/sites/InterviewForce......xml
    * SiteGuest & SiteAdmin
 6. Save changes.
@@ -20,7 +21,7 @@
 8. Create a new digital experience/site.
    * Use the "Build Your Own" template. (NOT the "Build your own (LWR)")
    * Make sure to put something in the URL!!
-   * The site name must NOT be "InterviewForce"
+   * The site name must NOT be "InterviewBoard"
 9. Use the right-click menu to deploy source from manifest to the playground.    (DO NOT use sfdx force:source:push -f to push to the scratch org)
    * Or you can use sfdx force:source:deploy -x .\manifest\package.xml
 10. If deployed unsuccessfully, make sure you look at problems below.
