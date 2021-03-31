@@ -8,7 +8,7 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 - CongratulationsBoardContainer
     - This is the container for the CongratulationsBoard and AssociateSelection components. It also handles the AddToCongratsBoard event,
       effectively refreshing the Board whenever a new Associate is added. 
-- AssociateSelection
+- [AssociateSelection](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/AssociateSelection-Component)
     - This component allows a user to add an Associate to the Congratulations Board. It contains two dropdown lists: one for
       choosing an Associate and one for choosing the Client that selected them. It also includes an "Add Associate" button that uses
       the selected Associate and Client to add someone to the Board. Fires the AddToCongratsBoard event.
