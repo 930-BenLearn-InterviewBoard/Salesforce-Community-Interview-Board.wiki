@@ -32,7 +32,7 @@
    2&3) create scratch org
       
 # Problems?
-   Deployment: some people have to use SOAP instead of rest API. If you are having problems deploying, try:
+   Deployment: some people have to use SOAP instead of rest API. If you are having problems deploying (ie getting html responses), try:
    in VS code terminal, write:
    sfdx config:set restDeploy=false
 
