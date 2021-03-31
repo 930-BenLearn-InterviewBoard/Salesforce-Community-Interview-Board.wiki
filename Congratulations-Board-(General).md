@@ -6,23 +6,20 @@ The Congratulations Board is a table that displays associates for seven days aft
 The Congratulations Board is accessible via the Administration tab in the Interview Board Administration application. It is currently in the ninth tab. The tabs are defined in the InterviewForceComponent component.
 
 ## Aura Components
-- CongratulationsBoardContainer
-    - This is the container for the CongratulationsBoard and AssociateSelection components. It also handles the AddToCongratsBoard event,
-      effectively refreshing the Board whenever a new Associate is added. 
+- [CongratulationsBoardContainer](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardContainer-Component)
+    - Container for the CongratulationsBoard and AssociateSelection components. Handles the AddToCongratsBoard event.
 - [AssociateSelection](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/AssociateSelection-Component)
-    - This component allows a user to add an Associate to the Congratulations Board. It contains two dropdown lists: one for
-      choosing an Associate and one for choosing the Client that selected them. It also includes an "Add Associate" button that uses
-      the selected Associate and Client to add someone to the Board. Fires the AddToCongratsBoard event.
+    - Allows a user to add an Associate to the Congratulations Board. Fires the AddToCongratsBoard event.
 - [CongratulationsBoard](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoard-Component)
-    - This contains the data table used as the Congratulations Board, along with the congratsText and showConfettiCMP components.
+    - Contains the data table used as the Congratulations Board, along with the congratsText and showConfettiCMP components.
 - showConfettiCMP
-    - This component controls the confetti. Uses the confetti.js static resource.
+    - Controls the confetti. Uses the confetti.js static resource.
 - congratsText
-    - This component is used for the header of the table. Uses the confetti.js static resource.
+    - Used as the header of the table. Uses the confetti.js static resource.
 
 ## Events
 - AddToCongratsBoard
-    - Custom COMPONENT event intended to work with the CongratulationsBoardContainer component to refresh the CongratulationsBoard component after an associate is added to the Board.
+    - Custom COMPONENT event. Intended to work with the CongratulationsBoardContainer component to refresh the CongratulationsBoard component after an associate is added to the Board.
 
 ## Static Resources
 - confetti.js
@@ -30,7 +27,7 @@ The Congratulations Board is accessible via the Administration tab in the Interv
 
 ## Apex Classes
 - [CongratulationsBoardController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardController-Class)
-- CongratulationsBoardcontrollerTest
+- CongratulationsBoardControllerTest
 - [AssociateSelectionController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/AssociateSelectionController-Class)
 - AssociateSelectionControllerTest
 
@@ -41,7 +38,7 @@ The Congratulations Board is accessible via the Administration tab in the Interv
 ## Related Fields
 - Date Selected (Date_Selected__c)
     - Date field on Contact object.
-    - Holds the date the Associate was selected.
+    - Holds the date the associate was selected.
 - Client (Client__c)
     - Lookup(Account) field on Contact object.
     - Represents the client an associate has been selected by.
