@@ -1,8 +1,9 @@
 # The Congratulations Board
 ## Overview
-This is a general overview of everything involved with the Congratulations board, with links to relevant documentation if it exists.
-The Congratulations Board is currently accessible via the Administration tab in the Interview Board Administration application. 
-It is currently the ninth tab within that section. (The tabs are defined in the InterviewForceComponent component.)
+The Congratulations Board is a table that displays associates for seven days after they are selected by a client. It shows the associate's name, the client that selected them, and the date they were selected. An administrator can add associates to the Board as they are selected. This wiki page provides an overview of the composition of the Board and other relevant information.
+
+## Location
+The Congratulations Board is accessible via the Administration tab in the Interview Board Administration application. It is currently in the ninth tab. The tabs are defined in the InterviewForceComponent component.
 
 ## Aura Components
 - CongratulationsBoardContainer
@@ -21,7 +22,7 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 
 ## Events
 - AddToCongratsBoard
-    - Custom event that fires whenever an Associate is successfully added.
+    - Custom COMPONENT event intended to work with the CongratulationsBoardContainer component to refresh the CongratulationsBoard component after an associate is added to the Board.
 
 ## Static Resources
 - confetti.js
