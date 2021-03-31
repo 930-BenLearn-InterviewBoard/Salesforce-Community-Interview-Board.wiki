@@ -14,7 +14,7 @@ This is the main method of the class. It is @AuraEnabled and returns a wrapper l
 Returns a list of record types. The first entry in the list is the Associate record type of the Contact object. The second entry is the Client record type of the Account object. Used by getAssociateList method.
 
 ## Inner Class: AssociateClientWrapper
-This acts as a wrapper class which contains an Associate's Id, the Associate's name, the date they were selected, and the Client's name. Necessary because the <lightning:dataTable> in the CongratulationsBoard component cannot display fields from a parent object directly (i.e. the Client's name).  
+This acts as a wrapper class which contains an associate's Id, the associate's name, the date they were selected, and the client's name. It is necessary because the <lightning:dataTable> in the CongratulationsBoard component cannot display fields from a parent object directly (i.e. the client's name).  
 ### Properties:
 - public Id associateId
 - public String associateName
@@ -22,4 +22,4 @@ This acts as a wrapper class which contains an Associate's Id, the Associate's n
 - public Date dateSelected
 ### Methods:
 #### public AssociateClientWrapper(Contact associate, String clientName)
-Basic constructor that sets the parameters based off of the given Associate record and Client name. All properties are @AuraEnabled.
+Basic constructor that sets the parameters based off of the given associate record and client name. All properties are @AuraEnabled.
