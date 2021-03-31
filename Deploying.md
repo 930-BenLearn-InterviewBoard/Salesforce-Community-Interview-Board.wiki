@@ -26,7 +26,7 @@
 10. Use the right-click menu to deploy source from manifest to the playground.    (DO NOT use sfdx force:source:push -f to push to the scratch org)
    * Or you can use sfdx force:source:deploy -x .\manifest\package.xml
 11. If deployed unsuccessfully, make sure you look at problems below.
-12. When you deployed successfully, go to "All Sites" in Setup, open the "Interview Force" Builder, and publish the page on the top right. (If you don't do this, the Interview Force App will not work).
+12. When you deployed successfully, go to "All Sites" in Setup, open the "Interview Board" Builder, and publish the page on the top right. (If you don't do this, the Interview Force App will not work).
 
    Alternative steps:
    2&3) create scratch org
