@@ -1,4 +1,4 @@
-# The Congratulations Board (WIP)
+# The Congratulations Board
 ## Overview
 This is a general overview of everything involved with the Congratulations board, with links to relevant documentation if it exists.
 The Congratulations Board is currently accessible via the Administration tab in the Interview Board Administration application. 
@@ -11,7 +11,7 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 - AssociateSelection
     - This component allows a user to add an Associate to the Congratulations Board. It contains two dropdown lists: one for
       choosing an Associate and one for choosing the Client that selected them. It also includes an "Add Associate" button that uses
-      the selected Associate and Client to add someone to the Board. 
+      the selected Associate and Client to add someone to the Board. Fires the AddToCongratsBoard event.
 - CongratulationsBoard
     - This contains the data table used as the Congratulations Board, along with the congratsText and showConfettiCMP components.
 - showConfettiCMP
