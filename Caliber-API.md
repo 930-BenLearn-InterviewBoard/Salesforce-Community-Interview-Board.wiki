@@ -2,7 +2,6 @@
 ## Training Service
 * Data about batches, employees, and associates
 * API Documentation https://caliber2-mock.revaturelabs.com/mock/training/swagger-ui.html
-* Only API with endpoints in use currently.
 
 ## Evaluation Service
 * Data about assessments, grades, and mock interview notes
@@ -10,14 +9,12 @@
 * Three endpoints:
 1. Assessments: A "challenge" in the org. Still needs to be retrieved from API.
 2. Grades: How trainees did on a challenge
-3. notes: General notes about trainees _from admins_
+3. Notes: General notes about trainees _from admins_. Currently unused.
 
 ## Category Service
 * Data about categories for QC Sessions and Assessments
 * API Documentation: https://caliber2-mock.revaturelabs.com/mock/category/swagger-ui.html
-* Only 1 endpoint.
-* Are these stacks? are these primary/sub techs?
-* Needs to be uploaded to the org.
+* Only a single endpoint with information on topics associates learn.
 
 ## Quality Audit Service
 * Data about QC Results
