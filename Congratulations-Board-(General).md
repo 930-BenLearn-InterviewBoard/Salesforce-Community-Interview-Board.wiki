@@ -25,6 +25,7 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 
 ## Static Resources
 - confetti.js
+    - Contains the code that controls the confetti.
 
 ## Apex Classes
 - [CongratulationsBoardController](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoardController-Class)
@@ -40,8 +41,6 @@ It is currently the ninth tab within that section. (The tabs are defined in the 
 - Date Selected (Date_Selected__c)
     - Date field on Contact object.
     - Holds the date the Associate was selected.
-    - Automatically set to the current date when  
-      the Client__c field is populated.
 - Client (Client__c)
     - Lookup(Account) field on Contact object.
     - Represents the client an associate has been selected by.
