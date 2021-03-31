@@ -173,6 +173,10 @@ This tab is pretty similar to Kahoot. After you register for quizzing, it lists 
 
 
 # To-do list:
+* Congradulations Board Features:
+> - Better Styling
+> - Ability to remove an associate from batch
+* Clearer and more understandable documentation
 * Packaging needs to be completed.
 * Old code needs to be removed (some has been marked for removal in the wiki).
 
