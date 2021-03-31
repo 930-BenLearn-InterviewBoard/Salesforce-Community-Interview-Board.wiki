@@ -9,13 +9,21 @@ Please make sure that you check out the wiki for more information regarding this
 
 ## Technologies Used
 
-* The Salesforce Tech Stack:
+* Git and Github
+* Postman
+* VSCode and Dev Console
+* SFDX CLI
+* Heroku
+* Microsoft
+> - Azure
+> - Graph API
+> - Active Directory
+* Zoom, Google Suite, and Discord
+* Salesforce Tech Stack:
 > - Salesforce Orgs
 > - Aura Components
 > - Apex (Triggers, controllers, test classes)
 > - Declarative tools
-* VS Code
-* Github
 
 # Setting up your Repo
 
