@@ -1,7 +1,7 @@
 # CongratulationsBoardController Class
 
 ## Class Purpose
-This is the controller for the CongratulationsBoard Aura Component.
+This is the controller for the [CongratulationsBoard Aura component](https://github.com/930-BenLearn-InterviewBoard/Salesforce-Community-Interview-Board/wiki/CongratulationsBoard-Component).
 
 ## Attributes
 No public attributes.
